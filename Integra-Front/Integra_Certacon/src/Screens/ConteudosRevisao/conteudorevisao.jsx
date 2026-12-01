@@ -12,7 +12,14 @@ import {
     Pencil,
     X,
     Eye,
-    Send
+    Send,
+    Clock,
+    CheckCircle2,
+    XCircle,
+    Search,
+    RefreshCw,
+    FileText,
+    Inbox
 } from "lucide-react";
 
 import { requisicaoApi } from "../../services/api";
@@ -943,12 +950,36 @@ function ConteudoRevisao() {
             ? "Não foi possível carregar suas permissões."
             : erro;
 
-    const mensagemLista =
-        carregandoLista
-            ? "Carregando conteúdos..."
-            : erroLista
-                ? erroLista
-                : "Nenhum conteúdo encontrado.";
+    const IconeAba = { Pendente: Clock, Aprovado: CheckCircle2, Rejeitado: XCircle }[abaAtiva];
+    const tituloVazio = pesquisa.trim() ? "Nenhum resultado encontrado" : {
+        Pendente: "Nenhum conteúdo aguardando revisão",
+        Aprovado: "Nenhum conteúdo aprovado",
+        Rejeitado: "Nenhum conteúdo rejeitado"
+    }[abaAtiva];
+    const descricaoVazia = pesquisa.trim()
+        ? "Tente buscar por outro título, tema ou autor."
+        : {
+            Pendente: "Os conteúdos enviados para revisão aparecerão aqui.",
+            Aprovado: "Os conteúdos aprovados disponíveis para publicação aparecerão aqui.",
+            Rejeitado: "Os conteúdos rejeitados aparecerão aqui."
+        }[abaAtiva];
+
+    function estadoLista() {
+        if (carregandoLista) return (
+            <div className="revisao-skeleton-lista" role="status" aria-label="Carregando conteúdos">
+                {[0, 1, 2].map(i => <span key={i} aria-hidden="true" />)}
+            </div>
+        );
+        if (erroLista) return <p role="status">{erroLista}</p>;
+        return (
+            <div className="revisao-estado-vazio" role="status">
+                <span className="revisao-vazio-icone"><Inbox size={30} aria-hidden="true" /></span>
+                <strong>{tituloVazio}</strong>
+                <p>{descricaoVazia}</p>
+                {pesquisa.trim() && <button type="button" onClick={() => alterarPesquisa("")}>Limpar pesquisa</button>}
+            </div>
+        );
+    }
 
     // =========================================
     // RENDERIZAÇÃO
@@ -965,11 +996,20 @@ function ConteudoRevisao() {
 
                 <section className="revisao-conteudo">
 
-                    <h1 className="revisao-titulo">
-
-                        Conteúdos para revisão
-
-                    </h1>
+                    <header className="revisao-cabecalho">
+                        <div>
+                            <span className="revisao-identificacao">GESTÃO EDITORIAL</span>
+                            <h1 className="revisao-titulo">Conteúdos para revisão</h1>
+                            <p>Revise, aprove e acompanhe os conteúdos tributários.</p>
+                            <span className="revisao-linha-destaque" aria-hidden="true" />
+                        </div>
+                        {podeRevisar && !carregandoPermissoes && !erroPermissoes && (
+                            <button type="button" className="revisao-atualizar" onClick={carregarConteudos} disabled={carregandoLista || acaoEmAndamento !== null}>
+                                <RefreshCw size={16} className={carregandoLista ? "revisao-girando" : ""} aria-hidden="true" />
+                                {carregandoLista ? "Atualizando..." : "Atualizar"}
+                            </button>
+                        )}
+                    </header>
 
                     {/* CARREGANDO PERMISSÕES */}
 
@@ -1045,6 +1085,7 @@ function ConteudoRevisao() {
 
                                     <button
                                         key={aba.chave}
+                                        aria-pressed={abaAtiva === aba.chave}
                                         type="button"
 
                                         className={
@@ -1058,9 +1099,11 @@ function ConteudoRevisao() {
                                         }
                                     >
 
-                                        {aba.titulo}{" "}
-
-                                        ({contagens[aba.chave]})
+                                        <span className="revisao-aba-icone" data-status={aba.chave}>
+                                            {aba.chave === "Pendente" ? <Clock size={19} /> : aba.chave === "Aprovado" ? <CheckCircle2 size={19} /> : <XCircle size={19} />}
+                                        </span>
+                                        <span className="revisao-aba-texto">{aba.titulo}</span>
+                                        <strong className="revisao-aba-contagem">{carregandoLista || erroLista ? "—" : contagens[aba.chave]}</strong>
 
                                     </button>
 
@@ -1071,6 +1114,7 @@ function ConteudoRevisao() {
                             {/* PESQUISA */}
 
                             <div className="revisao-pesquisa">
+                                <Search size={19} aria-hidden="true" />
 
                                 <input
                                     type="search"
@@ -1114,6 +1158,10 @@ function ConteudoRevisao() {
 
                             )}
 
+                            <div className="revisao-lista-cabecalho">
+                                <h2><IconeAba size={18} aria-hidden="true" /> {abas.find(aba => aba.chave === abaAtiva)?.titulo}</h2>
+                                {!carregandoLista && !erroLista && <span>{listaFiltrada.length} conteúdo(s)</span>}
+                            </div>
                             {/* TABELA DESKTOP */}
 
                             <div className="revisao-tabela-container">
@@ -1155,7 +1203,7 @@ function ConteudoRevisao() {
                                                     className="revisao-vazio"
                                                 >
 
-                                                    {mensagemLista}
+                                                    {estadoLista()}
 
                                                 </td>
 
@@ -1163,14 +1211,18 @@ function ConteudoRevisao() {
 
                                         ) : (
 
-                                            listaPaginada.map(item => (
+                                            listaPaginada.map((item, indice) => (
 
                                                 <tr
                                                     key={obterArtigoId(item)}
+                                                    style={{ "--revisao-atraso": `${indice * 45}ms` }}
                                                 >
 
                                                     <td>
-                                                        {item.titulo}
+                                                        <div className="revisao-artigo-titulo">
+                                                            <span className="revisao-artigo-icone"><FileText size={19} aria-hidden="true" /></span>
+                                                            <button type="button" onClick={() => visualizarConteudo(item)} disabled={acaoEmAndamento !== null}>{item.titulo}</button>
+                                                        </div>
                                                     </td>
 
                                                     <td>
@@ -1194,8 +1246,10 @@ function ConteudoRevisao() {
 
                                                     <td>
 
-                                                        {item.autor ||
-                                                            "Não informado"}
+                                                        <div className="revisao-autor">
+                                                            <span aria-hidden="true">{String(item.autor || "?").trim().split(/\s+/).slice(0, 2).map(p => p.charAt(0).toUpperCase()).join("")}</span>
+                                                            {item.autor || "Não informado"}
+                                                        </div>
 
                                                     </td>
 
@@ -1225,18 +1279,19 @@ function ConteudoRevisao() {
                                 erroLista ||
                                 listaPaginada.length === 0 ? (
 
-                                    <p className="revisao-vazio-mobile">
+                                    <div className="revisao-vazio-mobile">
 
-                                        {mensagemLista}
+                                        {estadoLista()}
 
-                                    </p>
+                                    </div>
 
                                 ) : (
 
-                                    listaPaginada.map(item => (
+                                    listaPaginada.map((item, indice) => (
 
                                         <article
                                             key={obterArtigoId(item)}
+                                                    style={{ "--revisao-atraso": `${indice * 45}ms` }}
 
                                             className="revisao-cartao"
                                         >

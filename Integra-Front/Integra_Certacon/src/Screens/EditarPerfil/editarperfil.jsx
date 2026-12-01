@@ -6,7 +6,7 @@ import "./editarperfil.css";
 import { requisicaoApi } from "../../services/api";
 import usePermissoes from "../../hooks/usePermissoes";
 
-import Pessoa from "../../assets/Icones/Pessoa.png";
+import { Camera, Pencil, ShieldCheck, Settings, ChevronRight, LockKeyhole } from "lucide-react";
 import ChaveSenha from "../../assets/Icones/ChaveSenha.png";
 import TelefonePerfil from "../../assets/Icones/TelefonePerfil.png";
 import SairCinza from "../../assets/Icones/SairCinza.png";
@@ -1205,7 +1205,11 @@ function EditarPerfil() {
 
                     </NavLink>
 
-                    <h1>Meu Perfil</h1>
+                    <header className="perfil-cabecalho">
+                        <span>MINHA CONTA</span>
+                        <h1>Meu Perfil</h1>
+                        <p>Gerencie suas informações pessoais e a segurança da sua conta.</p>
+                    </header>
 
                     {/* MENSAGENS */}
 
@@ -1244,11 +1248,11 @@ function EditarPerfil() {
 
                     ) : carregando ? (
 
-                        <p role="status">
-
-                            Carregando informações do perfil...
-
-                        </p>
+                        <div className="perfil-skeleton" role="status">
+                            <span>Carregando informações do perfil...</span>
+                            <div aria-hidden="true" className="perfil-skeleton-capa" />
+                            <div aria-hidden="true" className="perfil-skeleton-linhas" />
+                        </div>
 
                     ) : erroPerfil ? (
 
@@ -1288,7 +1292,9 @@ function EditarPerfil() {
                                 CARTÃO PRINCIPAL
                             ================================= */}
 
-                            <div className="cartao-perfil">
+                            <div className={`cartao-perfil ${modoEdicao ? "perfil-em-edicao" : ""}`}>
+                                <div className="perfil-capa" aria-hidden="true"><span>INTEGRA</span></div>
+                                <div className="perfil-identidade">
 
                                 {/* FOTO */}
 
@@ -1296,17 +1302,13 @@ function EditarPerfil() {
 
                                     <div className="foto-perfil1">
 
-                                        <img
-                                            src={fotoPerfil || Pessoa}
-
-                                            alt="Foto do usuário"
-
-                                            className={
-                                                fotoPerfil
-                                                    ? "foto-personalizada"
-                                                    : "foto-padrao"
-                                            }
-                                        />
+                                        {fotoPerfil ? (
+                                            <img src={fotoPerfil} alt="Foto do usuário" className="foto-personalizada" />
+                                        ) : (
+                                            <span className="perfil-iniciais" aria-label="Avatar do usuário">
+                                                {perfil.nome.trim().split(/\s+/).filter(Boolean).slice(0, 2).map(nome => nome[0]).join("").toUpperCase() || "U"}
+                                            </span>
+                                        )}
 
                                     </div>
 
@@ -1346,7 +1348,8 @@ function EditarPerfil() {
                                             }
                                         >
 
-                                            {carregandoFoto
+                                            <Camera size={15} aria-hidden="true" />
+                                             {carregandoFoto
 
                                                 ? "Carregando foto..."
 
@@ -1444,6 +1447,11 @@ function EditarPerfil() {
 
                                 </div>
 
+                                </div>
+                                <div className="perfil-secao-titulo">
+                                    <h3>Informações pessoais</h3>
+                                    {modoEdicao && <span>Modo de edição</span>}
+                                </div>
                                 {/* INFORMAÇÕES PESSOAIS */}
 
                                 <div className="informacoes-perfil">
@@ -1683,6 +1691,7 @@ function EditarPerfil() {
                                             disabled={ocupado}
                                         >
 
+                                            <Pencil size={16} aria-hidden="true" />
                                             Editar Perfil
 
                                         </button>
@@ -1703,7 +1712,7 @@ function EditarPerfil() {
 
                                 <div className="cartao-configuracao">
 
-                                    <h3>Segurança</h3>
+                                    <h3><ShieldCheck size={20} aria-hidden="true" /> Segurança</h3>
 
                                     <div className="configuracao-item">
 
@@ -1720,7 +1729,7 @@ function EditarPerfil() {
 
                                             <span>MFA</span>
 
-                                            <p>Não configurado</p>
+                                            <p>Não disponível</p>
 
                                         </div>
 
@@ -1764,7 +1773,7 @@ function EditarPerfil() {
                                             alt=""
                                         />
 
-                                        Alterar Senha
+                                        Alterar Senha <ChevronRight size={16} aria-hidden="true" />
 
                                     </button>
 
@@ -1774,7 +1783,7 @@ function EditarPerfil() {
 
                                 <div className="cartao-configuracao cartao-preferencias">
 
-                                    <h3>Preferências</h3>
+                                    <h3><Settings size={20} aria-hidden="true" /> Preferências</h3>
 
                                     <div className="configuracao-item">
 
@@ -1887,6 +1896,7 @@ function EditarPerfil() {
                         onSubmit={alterarSenha}
                     >
 
+                        <div className="perfil-modal-icone"><LockKeyhole size={24} aria-hidden="true" /></div>
                         <h2 id="titulo-modal-senha">
 
                             Alterar Senha

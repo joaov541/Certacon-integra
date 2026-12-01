@@ -19,6 +19,41 @@ import ExpandirText from "../../assets/Icones/ExpandirText.png";
 
 const ITENS_POR_PAGINA = 5;
 
+// Rótulos visuais: o código original continua disponível no registro.
+const rotulosAcao = {
+    NOTA_FISCAL_IMPORTADA: "Nota fiscal importada",
+    USUARIO_ATUALIZADO: "Usuário atualizado",
+    USUARIO_DESATIVADO: "Usuário desativado",
+    ARTIGO_AUTORIZADO_IA: "Artigo autorizado para IA",
+    ARTIGO_REVOGADO_IA: "Autorização de IA revogada",
+    ARTIGO_PUBLICADO: "Artigo publicado",
+    ARTIGO_APROVADO: "Artigo aprovado",
+    ARTIGO_REJEITADO: "Artigo rejeitado",
+    ARTIGO_CRIADO: "Artigo criado",
+    ARTIGO_EDITADO: "Artigo editado",
+    ARTIGO_ARQUIVADO: "Artigo arquivado",
+    SENHA_REDEFINIDA: "Senha redefinida"
+};
+
+function rotuloAcao(acao) {
+    return Object.prototype.hasOwnProperty.call(rotulosAcao, acao)
+        ? rotulosAcao[acao]
+        : acao || "—";
+}
+
+function classeAcao(acao) {
+    const codigo = String(acao || "").toUpperCase();
+    if (/REJEIT|DESATIV|REVOG|EXCLU|ERRO|FALHA|BLOQUE/.test(codigo)) return "acao-atencao";
+    if (/ARQUIV|AJUSTE|CANCEL/.test(codigo)) return "acao-aviso";
+    if (/IMPORTAD|APROVAD|PUBLICAD|AUTORIZAD|CRIAD/.test(codigo)) return "acao-positiva";
+    return "acao-neutra";
+}
+
+function iniciaisUsuario(nome) {
+    return String(nome || "Sistema").trim().split(/\s+/)
+        .slice(0, 2).map(parte => parte.charAt(0)).join("").toUpperCase();
+}
+
 // =========================================
 // FORMATAÇÃO DE DATA E HORA
 // =========================================
@@ -680,7 +715,11 @@ function Historicodeacoes() {
 
                     <div className="cabecalho-historico">
 
-                        <h1>Histórico de ações</h1>
+                        <div className="historico-titulo">
+                            <span className="historico-sobretitulo">SEGURANÇA E RASTREABILIDADE</span>
+                            <h1>Histórico de ações</h1>
+                            <p>Acompanhe as atividades e alterações registradas no sistema.</p>
+                        </div>
 
                         {acessoLiberado && (
 
@@ -694,11 +733,8 @@ function Historicodeacoes() {
                                 disabled={carregando}
                             >
 
-                                {carregando
-
-                                    ? "Atualizando..."
-
-                                    : "↻ Atualizar"}
+                                <span className={carregando ? "historico-giro" : ""} aria-hidden="true">↻</span>
+                                {carregando ? "Atualizando..." : "Atualizar"}
 
                             </button>
 
@@ -815,7 +851,11 @@ function Historicodeacoes() {
 
                             {/* FORMULÁRIO DE PESQUISA */}
 
-                            <form onSubmit={buscarAcoes}>
+                            <form onSubmit={buscarAcoes} className="historico-formulario">
+                                <div className="historico-filtros-titulo">
+                                    <strong>Consultar atividades</strong>
+                                    <span>Use os filtros e clique em Buscar</span>
+                                </div>
 
                                 <div className="pesquisa-historico">
 
@@ -1093,7 +1133,7 @@ function Historicodeacoes() {
                                                         value={tipo}
                                                     >
 
-                                                        {tipo}
+                                                        {rotuloAcao(tipo)}
 
                                                     </option>
 
@@ -1198,8 +1238,8 @@ function Historicodeacoes() {
 
                                     <span>
 
-                                        Registros de auditoria
-
+                                        <strong>Registros de auditoria</strong>
+                                        <span className="historico-contagem">{acoes.length} nesta página</span>
                                     </span>
 
                                     <span>
@@ -1214,7 +1254,7 @@ function Historicodeacoes() {
 
                             {/* TABELA DE HISTÓRICO */}
 
-                            <div className="tabela-historico">
+                            <div className="tabela-historico" aria-busy={carregandoLista}>
 
                                 <table>
 
@@ -1246,7 +1286,10 @@ function Historicodeacoes() {
                                                     className="sem-acoes"
                                                 >
 
-                                                    Carregando histórico...
+                                                    <span role="status">Carregando histórico...</span>
+                                                    <div className="historico-skeleton" aria-hidden="true">
+                                                        {Array.from({ length: ITENS_POR_PAGINA }, (_, i) => <span key={i} />)}
+                                                    </div>
 
                                                 </td>
 
@@ -1271,9 +1314,9 @@ function Historicodeacoes() {
 
                                         ) : acoes.length > 0 ? (
 
-                                            acoes.map(item => (
+                                            acoes.map((item, indice) => (
 
-                                                <tr key={item.logAuditoriaId}>
+                                                <tr key={item.logAuditoriaId} style={{ "--historico-atraso": `${indice * 45}ms` }}>
 
                                                     {/* DATA E HORA */}
 
@@ -1289,8 +1332,10 @@ function Historicodeacoes() {
 
                                                     <td>
 
-                                                        {item.usuarioNome ||
-                                                            "Sistema"}
+                                                        <div className="historico-usuario">
+                                                            <span className="historico-avatar" aria-hidden="true">{iniciaisUsuario(item.usuarioNome)}</span>
+                                                            <span>{item.usuarioNome || "Sistema"}</span>
+                                                        </div>
 
                                                     </td>
 
@@ -1298,11 +1343,12 @@ function Historicodeacoes() {
 
                                                     <td>
 
-                                                        <span className="historico-tipo-acao">
-
-                                                            {item.acao || "—"}
-
+                                                        <span className={`historico-tipo-acao ${classeAcao(item.acao)}`}>
+                                                            {rotuloAcao(item.acao)}
                                                         </span>
+                                                        {item.acao && rotuloAcao(item.acao) !== item.acao && (
+                                                            <small className="historico-codigo">{item.acao}</small>
+                                                        )}
 
                                                     </td>
 
