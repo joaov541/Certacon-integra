@@ -1,0 +1,352 @@
+
+* {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.integra-header {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+    padding: 18px 34px 10px;
+    background: #f3f6fc;
+    font-family: Arial, sans-serif;
+}
+
+/* PRIMEIRA LINHA */
+
+.integra-header .header-superior {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 15px;
+}
+
+.integra-header .header-logo {
+    display: block;
+    width: 290px;
+    max-width: 55%;
+    height: 105px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* USUÁRIO */
+
+.integra-header .header-usuario {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-shrink: 0;
+}
+
+.integra-header .header-foto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #1d2e68;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.integra-header .header-dados {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    white-space: nowrap;
+}
+
+.integra-header .header-dados strong {
+    color: #111;
+    font-size: 22px;
+}
+
+.integra-header .header-dados span {
+    color: #888;
+    font-size: 18px;
+}
+
+/* PESQUISA */
+
+.integra-header .header-pesquisa {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 53px;
+    gap: 15px;
+    padding: 0 25px;
+    border: 1.5px solid #888;
+    border-radius: 10px;
+    background: transparent;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.integra-header .header-pesquisa img {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.integra-header .header-pesquisa input {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+.integra-header .header-pesquisa input::placeholder {
+    color: #929292;
+}
+
+/* TABLETS */
+
+@media (min-width: 561px) and (max-width: 850px) {
+
+    .integra-header {
+        display: flex;
+        gap: 15px;
+        padding: 12px 22px 8px;
+    }
+
+    .integra-header .header-logo {
+        width: 210px;
+        height: 70px;
+    }
+
+    .integra-header .header-foto {
+        width: 55px;
+        height: 55px;
+    }
+
+    .integra-header .header-pesquisa {
+        height: 45px;
+    }
+
+    .integra-header .header-pesquisa input {
+        font-size: 15px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 560px) {
+
+    .integra-header {
+        display: flex;
+        gap: 8px;
+        padding: 10px 20px 8px;
+    }
+
+    .integra-header .header-superior {
+        min-height: 65px;
+    }
+
+    .integra-header .header-logo {
+        width: 190px;
+        max-width: 57%;
+        height: 65px;
+    }
+
+    .integra-header .header-usuario {
+        gap: 2px;
+    }
+
+    .integra-header .header-foto {
+        width: 48px;
+        height: 48px;
+        font-size: 15px;
+    }
+
+    .integra-header .header-pesquisa {
+        height: 44px;
+        gap: 10px;
+        padding: 0 13px;
+        border-radius: 9px;
+    }
+
+    .integra-header .header-pesquisa img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .integra-header .header-pesquisa input {
+        font-size: 15px;
+    }
+}
+
+/* CELULARES ESTREITOS */
+
+@media (max-width: 380px) {
+
+    .integra-header {
+        padding: 8px 15px 7px;
+        gap: 6px;
+    }
+
+    .integra-header .header-superior {
+        min-height: 58px;
+    }
+
+    .integra-header .header-logo {
+        max-width: 52%;
+        height: 58px;
+    }
+
+    .integra-header .header-foto {
+        width: 43px;
+        height: 43px;
+        font-size: 13px;
+    }
+
+    .integra-header .header-pesquisa {
+        height: 42px;
+    }
+
+    .integra-header .header-pesquisa input {
+        font-size: 14px;
+    }
+}
+
+/* FOTO DE PERFIL EM TABLETS E CELULARES */
+
+@media (max-width: 850px) {
+
+    .integra-header .header-usuario {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        gap: 0;
+    }
+
+    .integra-header .header-foto {
+        display: flex !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    .integra-header .header-dados {
+        display: none !important;
+    }
+}
+.integra-header .header-foto {
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.integra-header .header-foto .header-foto-imagem {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+
+/* ======================================
+   PESQUISA FUNCIONAL - HEADER MOBILE
+====================================== */
+
+.integra-header {
+    position: relative;
+}
+
+.integra-header .header-pesquisa-container {
+    position: relative;
+    width: 100%;
+    z-index: 1100;
+}
+
+.integra-header .header-pesquisa-container
+.header-pesquisa {
+    width: 100%;
+    margin: 0;
+}
+
+.integra-header .header-resultados-pesquisa {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 1200;
+
+    max-height: min(420px, 55vh);
+    overflow-y: auto;
+
+    background: #ffffff;
+    border: 1px solid #d9e2f0;
+    border-radius: 10px;
+
+    box-shadow: 0 8px 24px rgba(29, 46, 104, 0.16);
+}
+
+.integra-header .header-grupo-resultados h3 {
+    margin: 0;
+    padding: 12px 14px 8px;
+
+    color: #1d2e68;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.integra-header .header-resultado-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+
+    width: 100%;
+    padding: 11px 14px;
+
+    background: #ffffff;
+    border: none;
+    border-bottom: 1px solid #edf0f5;
+
+    text-align: left;
+    cursor: pointer;
+}
+
+.integra-header .header-resultado-item strong {
+    max-width: 100%;
+    color: #1d2e68;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.integra-header .header-resultado-item span {
+    color: #667085;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.integra-header .header-resultado-item:hover {
+    background: #f3f6fc;
+}
+
+.integra-header .header-pesquisa-mensagem {
+    margin: 0;
+    padding: 16px;
+    color: #667085;
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .integra-header .header-resultados-pesquisa {
+        max-height: 45vh;
+    }
+}

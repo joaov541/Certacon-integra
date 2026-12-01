@@ -1,0 +1,2105 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+.cc-pagina {
+    --cc-azul: #1d2e68;
+    --cc-laranja: #ff8500;
+    --cc-verde: #269b73;
+    --cc-vermelho: #a82d31;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 100vh;
+
+    background: #f4f7fb;
+    color: var(--cc-azul);
+
+    font-family: Arial, sans-serif;
+
+    box-sizing: border-box;
+}
+
+.cc-pagina * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   ANIMAÇÕES GERAIS
+========================================= */
+
+@keyframes ccFadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+@keyframes ccFadeInUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes ccFadeInDown {
+
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes ccPop {
+
+    0% {
+        opacity: 0;
+        transform: scale(0.55);
+    }
+
+    65% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes ccAlerta {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-4px);
+    }
+
+    50% {
+        transform: translateX(4px);
+    }
+
+    75% {
+        transform: translateX(-2px);
+    }
+
+}
+
+@keyframes ccGirar {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+/* =========================================
+   CABEÇALHO PÚBLICO
+========================================= */
+
+.cc-pagina .cc-topo {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    flex-shrink: 0;
+
+    gap: 20px;
+
+    width: 100%;
+
+    padding: 18px 5%;
+
+    background: var(--cc-azul);
+
+    animation:
+        ccFadeInDown 0.5s ease-out backwards;
+}
+
+.cc-pagina .cc-topo img {
+    display: block;
+
+    width: 220px;
+    max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    transition: transform 0.25s ease;
+}
+
+.cc-pagina .cc-topo > a:hover img {
+    transform: scale(1.035);
+}
+
+.cc-pagina .cc-topo nav {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+}
+
+.cc-pagina .cc-topo a {
+    color: #ffffff;
+
+    font-size: 15px;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.cc-pagina .cc-topo nav a:hover {
+    color: #ffb45e;
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+.cc-pagina .cc-main {
+    flex: 1;
+
+    width: 100%;
+    max-width: 1050px;
+
+    min-width: 0;
+
+    margin: 0 auto;
+
+    padding: 48px 24px;
+}
+
+/* =========================================
+   BOTÃO VOLTAR
+========================================= */
+
+.cc-pagina .cc-voltar {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    width: fit-content;
+
+    margin-bottom: 22px;
+
+    color: #447fbe;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    animation:
+        ccFadeInUp 0.4s ease-out backwards;
+
+    transition: color 0.2s ease;
+}
+
+.cc-pagina .cc-voltar svg {
+    transition: transform 0.2s ease;
+}
+
+.cc-pagina .cc-voltar:hover {
+    color: var(--cc-laranja);
+}
+
+.cc-pagina .cc-voltar:hover svg {
+    transform: translateX(-4px);
+}
+
+/* =========================================
+   CABEÇALHO DA FERRAMENTA
+========================================= */
+
+.cc-pagina .cc-cabecalho-ferramenta {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+
+    animation:
+        ccFadeInUp 0.6s ease-out 0.08s backwards;
+}
+
+.cc-pagina .cc-icone-principal {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 78px;
+    height: 78px;
+
+    overflow: hidden;
+
+    border: 1px solid #d8e2f2;
+    border-radius: 18px;
+
+    background: linear-gradient(
+        145deg,
+        #e6edf9,
+        #f5f8fd
+    );
+
+    color: var(--cc-azul);
+
+    box-shadow:
+        0 4px 12px rgba(29, 46, 104, 0.08);
+}
+
+.cc-pagina .cc-icone-principal > svg {
+    position: relative;
+
+    z-index: 2;
+}
+
+/* BRILHO DO ÍCONE */
+
+.cc-pagina .cc-icone-brilho {
+    position: absolute;
+
+    top: -50%;
+    left: -80%;
+
+    width: 40%;
+    height: 200%;
+
+    transform: rotate(25deg);
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.85),
+        transparent
+    );
+
+    animation:
+        ccBrilhoIcone 1.4s ease-out 0.4s backwards;
+
+    pointer-events: none;
+}
+
+@keyframes ccBrilhoIcone {
+
+    from {
+        left: -80%;
+    }
+
+    to {
+        left: 160%;
+    }
+
+}
+
+.cc-pagina .cc-cabecalho-texto {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.cc-pagina .cc-etiqueta {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #a65a00;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.7px;
+}
+
+/* =========================================
+   TÍTULO E SUBTÍTULO
+========================================= */
+
+.cc-pagina .cc-main h1 {
+    margin: 0 0 8px;
+
+    color: var(--cc-azul);
+
+    font-size: 32px;
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+.cc-pagina .cc-sub {
+    margin: 0;
+
+    color: #526079;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+/* =========================================
+   CARTÕES
+========================================= */
+
+.cc-pagina .cc-card {
+    width: 100%;
+    min-width: 0;
+
+    margin-bottom: 22px;
+    padding: 24px;
+
+    border: 1px solid #d7dfec;
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 3px 12px rgba(29, 46, 104, 0.05);
+}
+
+.cc-pagina .cc-formulario {
+    position: relative;
+
+    animation:
+        ccFadeInUp 0.6s ease-out 0.18s backwards;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.cc-pagina .cc-formulario:focus-within {
+    border-color: #b9c8e1;
+
+    box-shadow:
+        0 5px 20px rgba(29, 46, 104, 0.08);
+}
+
+.cc-pagina .cc-formulario-processando {
+    border-color: #ffb45e;
+
+    box-shadow:
+        0 4px 20px rgba(255, 133, 0, 0.09);
+}
+
+/* =========================================
+   LABEL DO FORMULÁRIO
+========================================= */
+
+.cc-pagina .cc-card label {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: var(--cc-azul);
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* =========================================
+   CAMPO DA CHAVE
+========================================= */
+
+.cc-pagina .cc-input-container {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    width: 100%;
+
+    border: 1px solid #b9c5d8;
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.cc-pagina .cc-input-container:focus-within {
+    border-color: var(--cc-azul);
+
+    box-shadow:
+        0 0 0 3px rgba(29, 46, 104, 0.08);
+}
+
+.cc-pagina .cc-input-icone {
+    position: absolute;
+
+    left: 15px;
+
+    color: #8492aa;
+
+    pointer-events: none;
+
+    transition: color 0.25s ease;
+}
+
+.cc-pagina .cc-input-container:focus-within
+.cc-input-icone {
+    color: var(--cc-azul);
+}
+
+.cc-pagina .cc-card input {
+    display: block;
+
+    width: 100%;
+    min-width: 0;
+
+    height: 54px;
+
+    padding: 12px 45px 12px 48px;
+
+    border: none;
+    border-radius: 8px;
+
+    outline: none;
+
+    background: transparent;
+    color: #17254e;
+
+    font-family:
+        "Consolas",
+        "Courier New",
+        monospace;
+
+    font-size: 16px;
+    letter-spacing: 0.4px;
+}
+
+.cc-pagina .cc-card input::placeholder {
+    color: #929eb0;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    letter-spacing: 0;
+}
+
+.cc-pagina .cc-card input:disabled {
+    background: #f7f9fc;
+
+    cursor: not-allowed;
+}
+
+/* FORMATO COMPLETO */
+
+.cc-pagina .cc-input-completo {
+    border-color: #79bfa0;
+}
+
+.cc-pagina .cc-input-check {
+    position: absolute;
+
+    right: 14px;
+
+    color: var(--cc-verde);
+
+    animation:
+        ccPop 0.35s ease-out backwards;
+
+    pointer-events: none;
+}
+
+/* FORMATO INVÁLIDO */
+
+.cc-pagina .cc-input-invalido {
+    border-color: var(--cc-vermelho);
+}
+
+/* =========================================
+   BARRA DE PREENCHIMENTO
+========================================= */
+
+.cc-pagina .cc-preenchimento {
+    width: 100%;
+    height: 4px;
+
+    margin-top: 10px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #e9eef6;
+}
+
+.cc-pagina .cc-preenchimento > span {
+    display: block;
+
+    width: 0;
+    height: 100%;
+
+    border-radius: inherit;
+
+    background: linear-gradient(
+        90deg,
+        var(--cc-azul),
+        var(--cc-laranja)
+    );
+
+    transition:
+        width 0.25s ease,
+        background 0.25s ease;
+}
+
+.cc-pagina .cc-preenchimento-completo > span {
+    background: var(--cc-verde);
+}
+
+.cc-pagina .cc-preenchimento-invalido > span {
+    background: var(--cc-vermelho);
+}
+
+/* =========================================
+   CONTADOR E SALDO
+========================================= */
+
+.cc-pagina .cc-info {
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 12px;
+
+    color: #526079;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+.cc-pagina .cc-info span:first-child {
+    flex-shrink: 0;
+
+    font-weight: 600;
+
+    font-variant-numeric: tabular-nums;
+}
+
+.cc-pagina .cc-info span:last-child {
+    flex: 1;
+
+    min-width: 0;
+
+    text-align: right;
+}
+
+.cc-pagina .cc-contador-invalido {
+    color: var(--cc-vermelho);
+}
+
+.cc-pagina .cc-contador-completo {
+    color: #18764e;
+}
+
+/* =========================================
+   BOTÕES DO FORMULÁRIO
+========================================= */
+
+.cc-pagina .cc-acoes {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 24px;
+}
+
+.cc-pagina .cc-acoes button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    min-height: 44px;
+
+    padding: 12px 20px;
+
+    border: 1px solid var(--cc-azul);
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        opacity 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* CONSULTAR */
+
+.cc-pagina .cc-botao-consultar {
+    background: var(--cc-azul);
+    color: #ffffff;
+}
+
+.cc-pagina .cc-botao-consultar:hover:not(:disabled) {
+    background: #30478e;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 4px 12px rgba(29, 46, 104, 0.15);
+}
+
+.cc-pagina .cc-botao-consultar:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+/* LIMPAR */
+
+.cc-pagina .cc-botao-limpar {
+    background: #ffffff;
+    color: var(--cc-azul);
+}
+
+.cc-pagina .cc-botao-limpar svg {
+    transition: transform 0.35s ease;
+}
+
+.cc-pagina .cc-botao-limpar:hover:not(:disabled) {
+    background: #e8eef8;
+}
+
+.cc-pagina .cc-botao-limpar:hover:not(:disabled) svg {
+    transform: rotate(-45deg);
+}
+
+.cc-pagina .cc-acoes button:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+/* =========================================
+   MENSAGENS DE ERRO
+========================================= */
+
+.cc-pagina .cc-erro {
+    color: var(--cc-vermelho);
+
+    overflow-wrap: anywhere;
+}
+
+.cc-pagina .cc-mensagem-erro {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 18px 0 0;
+
+    padding: 13px 15px;
+
+    border: 1px solid #e7b4b4;
+    border-radius: 8px;
+
+    background: #fff2f2;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    animation:
+        ccFadeInUp 0.3s ease-out backwards;
+}
+
+.cc-pagina .cc-mensagem-erro svg {
+    flex-shrink: 0;
+}
+
+/* =========================================
+   SCANNER DIGITAL
+========================================= */
+
+.cc-pagina .cc-scanner-painel {
+    position: relative;
+
+    width: 100%;
+
+    margin-bottom: 24px;
+    padding: 24px;
+
+    overflow: hidden;
+
+    border: 1px solid #d7dfec;
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 5px 20px rgba(29, 46, 104, 0.07);
+
+    animation:
+        ccFadeInUp 0.4s ease-out backwards;
+}
+
+/* CABEÇALHO DO SCANNER */
+
+.cc-pagina .cc-scanner-cabecalho {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.cc-pagina .cc-scanner-cabecalho > div:nth-child(2) {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.cc-pagina .cc-scanner-icone {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 10px;
+
+    background: #fff0de;
+    color: #b85e00;
+}
+
+.cc-pagina .cc-scanner-cabecalho h3 {
+    margin: 0 0 5px;
+
+    color: var(--cc-azul);
+
+    font-size: 16px;
+}
+
+.cc-pagina .cc-scanner-cabecalho p {
+    margin: 0;
+
+    color: #697386;
+
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* =========================================
+   STATUS DE PROCESSAMENTO
+========================================= */
+
+.cc-pagina .cc-scanner-status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 7px 11px;
+
+    border: 1px solid #ffe0b7;
+    border-radius: 20px;
+
+    background: #fff5e8;
+    color: #a65a00;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.cc-pagina .cc-scanner-status > span {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: var(--cc-laranja);
+
+    animation:
+        ccPulsoStatus 1.3s ease-out infinite;
+}
+
+@keyframes ccPulsoStatus {
+
+    0% {
+        box-shadow:
+            0 0 0 0 rgba(255, 133, 0, 0.45);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 7px rgba(255, 133, 0, 0);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0 rgba(255, 133, 0, 0);
+    }
+
+}
+
+/* =========================================
+   ÁREA DE LEITURA
+========================================= */
+
+.cc-pagina .cc-scanner-area {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 145px;
+
+    overflow: hidden;
+
+    border: 1px solid #dce4ef;
+    border-radius: 9px;
+
+    background:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0,
+            transparent 23px,
+            rgba(29, 46, 104, 0.025) 24px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0,
+            transparent 23px,
+            rgba(29, 46, 104, 0.025) 24px
+        ),
+        #f4f7fc;
+}
+
+/* CANTOS DO SCANNER */
+
+.cc-pagina .cc-scanner-canto {
+    position: absolute;
+
+    z-index: 3;
+
+    width: 24px;
+    height: 24px;
+
+    border-color: var(--cc-azul);
+    border-style: solid;
+
+    pointer-events: none;
+}
+
+.cc-pagina .cc-scanner-canto.superior-esquerdo {
+    top: 12px;
+    left: 12px;
+
+    border-width: 2px 0 0 2px;
+    border-radius: 5px 0 0 0;
+}
+
+.cc-pagina .cc-scanner-canto.superior-direito {
+    top: 12px;
+    right: 12px;
+
+    border-width: 2px 2px 0 0;
+    border-radius: 0 5px 0 0;
+}
+
+.cc-pagina .cc-scanner-canto.inferior-esquerdo {
+    bottom: 12px;
+    left: 12px;
+
+    border-width: 0 0 2px 2px;
+    border-radius: 0 0 0 5px;
+}
+
+.cc-pagina .cc-scanner-canto.inferior-direito {
+    right: 12px;
+    bottom: 12px;
+
+    border-width: 0 2px 2px 0;
+    border-radius: 0 0 5px 0;
+}
+
+/* =========================================
+   CÓDIGO DE BARRAS ILUSTRATIVO
+========================================= */
+
+.cc-pagina .cc-scanner-barras {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 3px;
+
+    width: 85%;
+    max-width: 500px;
+
+    height: 85px;
+
+    overflow: hidden;
+}
+
+.cc-pagina .cc-scanner-barras > span {
+    display: block;
+
+    flex-shrink: 1;
+
+    min-width: 1px;
+
+    background: var(--cc-azul);
+
+    border-radius: 1px;
+
+    opacity: 0.9;
+}
+
+/* =========================================
+   LINHA DO SCANNER
+========================================= */
+
+.cc-pagina .cc-scanner-linha {
+    position: absolute;
+
+    z-index: 4;
+
+    top: 15px;
+    bottom: 15px;
+    left: 7%;
+
+    width: 3px;
+
+    border-radius: 4px;
+
+    background: var(--cc-laranja);
+
+    box-shadow:
+        0 0 5px #ff8500,
+        0 0 12px rgba(255, 133, 0, 0.8),
+        0 0 24px rgba(255, 133, 0, 0.5);
+
+    animation:
+        ccVarredura 1.6s ease-in-out infinite alternate;
+
+    pointer-events: none;
+}
+
+/* LUZ DA VARREDURA */
+
+.cc-pagina .cc-scanner-luz {
+    position: absolute;
+
+    z-index: 2;
+
+    top: 0;
+    bottom: 0;
+    left: 7%;
+
+    width: 100px;
+
+    transform: translateX(-50%);
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 133, 0, 0.13),
+        transparent
+    );
+
+    animation:
+        ccVarredura 1.6s ease-in-out infinite alternate;
+
+    pointer-events: none;
+}
+
+@keyframes ccVarredura {
+
+    from {
+        left: 7%;
+    }
+
+    to {
+        left: 93%;
+    }
+
+}
+
+/* =========================================
+   CHAVE EM PROCESSAMENTO
+========================================= */
+
+.cc-pagina .cc-scanner-chave {
+    width: 100%;
+
+    margin-top: 14px;
+
+    color: #697386;
+
+    font-family:
+        "Consolas",
+        "Courier New",
+        monospace;
+
+    font-size: 12px;
+
+    line-height: 1.6;
+    letter-spacing: 1px;
+
+    text-align: center;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   BARRA DE PROCESSAMENTO INDETERMINADA
+========================================= */
+
+.cc-pagina .cc-scanner-progresso {
+    position: relative;
+
+    width: 100%;
+    height: 5px;
+
+    margin-top: 18px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #e9eef6;
+}
+
+.cc-pagina .cc-scanner-progresso > span {
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 0;
+
+    width: 35%;
+
+    border-radius: inherit;
+
+    background: linear-gradient(
+        90deg,
+        var(--cc-azul),
+        var(--cc-laranja)
+    );
+
+    animation:
+        ccProcessamento 1.5s ease-in-out infinite;
+}
+
+@keyframes ccProcessamento {
+
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(300%);
+    }
+
+}
+
+/* =========================================
+   RODAPÉ DO SCANNER
+========================================= */
+
+.cc-pagina .cc-scanner-rodape {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-top: 16px;
+
+    color: #526079;
+
+    font-size: 13px;
+}
+
+.cc-pagina .cc-spinner {
+    display: block;
+
+    flex-shrink: 0;
+
+    width: 19px;
+    height: 19px;
+
+    border: 2px solid #dce5f3;
+    border-top-color: var(--cc-laranja);
+
+    border-radius: 50%;
+
+    animation:
+        ccGirar 0.75s linear infinite;
+}
+
+/* =========================================
+   RESULTADO DA CONSULTA
+========================================= */
+
+.cc-pagina .cc-resultado {
+    position: relative;
+
+    border-left: 4px solid #d7dfec;
+
+    animation:
+        ccFadeInUp 0.5s ease-out backwards;
+}
+
+.cc-pagina .cc-resultado-valido {
+    border-left-color: var(--cc-verde);
+}
+
+.cc-pagina .cc-resultado-invalido {
+    border-left-color: var(--cc-vermelho);
+}
+
+.cc-pagina .cc-resultado-titulo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    margin-bottom: 16px;
+}
+
+.cc-pagina .cc-resultado-etiqueta {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #697386;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1.3px;
+}
+
+.cc-pagina .cc-resultado-titulo h2 {
+    margin: 0;
+
+    font-size: 22px;
+
+    line-height: 1.4;
+}
+
+.cc-pagina .cc-valida {
+    color: #18764e;
+}
+
+/* =========================================
+   ÍCONE DO RESULTADO
+========================================= */
+
+.cc-pagina .cc-resultado-icone {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 52px;
+    height: 52px;
+
+    border-radius: 50%;
+}
+
+.cc-pagina
+.cc-resultado-valido
+.cc-resultado-icone {
+    background: #dff4e8;
+    color: #18764e;
+
+    animation:
+        ccPop 0.5s ease-out backwards;
+}
+
+.cc-pagina
+.cc-resultado-invalido
+.cc-resultado-icone {
+    background: #ffe5e5;
+    color: var(--cc-vermelho);
+
+    animation:
+        ccAlerta 0.4s ease-out;
+}
+
+.cc-pagina .cc-resultado-mensagem {
+    margin: 0;
+
+    color: #526079;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+/* =========================================
+   CHAVE CONSULTADA
+========================================= */
+
+.cc-pagina .cc-chave-consultada {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    width: 100%;
+
+    margin-top: 20px;
+    padding: 16px;
+
+    border: 1px solid #dce4ef;
+    border-radius: 8px;
+
+    background: #f5f8fc;
+
+    animation:
+        ccFadeInUp 0.45s ease-out 0.1s backwards;
+}
+
+.cc-pagina .cc-chave-consultada span {
+    color: #526079;
+
+    font-size: 12px;
+}
+
+.cc-pagina .cc-chave-consultada strong {
+    color: var(--cc-azul);
+
+    font-family:
+        "Consolas",
+        "Courier New",
+        monospace;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   CABEÇALHO DOS DADOS
+========================================= */
+
+.cc-pagina .cc-dados-cabecalho {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 26px;
+
+    color: var(--cc-azul);
+
+    animation:
+        ccFadeInUp 0.45s ease-out 0.15s backwards;
+}
+
+.cc-pagina .cc-dados-cabecalho h3 {
+    margin: 0;
+
+    font-size: 16px;
+}
+
+/* =========================================
+   DADOS DA NOTA FISCAL
+========================================= */
+
+.cc-pagina .cc-dados {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(190px, 1fr));
+
+    gap: 12px;
+
+    margin: 15px 0 0;
+}
+
+.cc-pagina .cc-dados > div {
+    min-width: 0;
+
+    padding: 16px;
+
+    border: 1px solid #e2e8f2;
+    border-radius: 9px;
+
+    background: #edf2f9;
+
+    animation:
+        ccFadeInUp
+        0.5s
+        ease-out
+        var(--cc-atraso, 0ms)
+        backwards;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.cc-pagina .cc-dados > div:hover {
+    transform: translateY(-3px);
+
+    border-color: #bfcee4;
+
+    background: #e8eff9;
+
+    box-shadow:
+        0 4px 12px rgba(29, 46, 104, 0.08);
+}
+
+.cc-pagina .cc-dados dt {
+    margin-bottom: 7px;
+
+    color: #526079;
+
+    font-size: 13px;
+}
+
+.cc-pagina .cc-dados dd {
+    margin: 0;
+
+    color: var(--cc-azul);
+
+    font-size: 15px;
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   AVISO SOBRE A VALIDAÇÃO
+========================================= */
+
+.cc-pagina .cc-aviso {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: 1px solid #d5e1f2;
+    border-left: 3px solid #315ba8;
+    border-radius: 8px;
+
+    background: #eaf1fa;
+
+    animation:
+        ccFadeInUp 0.55s ease-out 0.3s backwards;
+}
+
+.cc-pagina .cc-aviso p {
+    margin: 0;
+
+    color: #526079;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+.cc-pagina .cc-aviso-icone {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 22px;
+    height: 22px;
+
+    color: #315ba8;
+}
+
+/* =========================================
+   ACESSO PARA VISITANTES
+========================================= */
+
+.cc-pagina .cc-acesso-publico {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 26px;
+
+    text-align: center;
+
+    animation:
+        ccFadeInUp 0.55s ease-out 0.4s backwards;
+}
+
+.cc-pagina .cc-acesso-publico p {
+    margin: 0;
+
+    color: #526079;
+
+    font-size: 14px;
+}
+
+.cc-pagina .cc-acesso-publico a {
+    color: var(--cc-azul);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.cc-pagina .cc-acesso-publico a:hover {
+    color: #b85e00;
+
+    text-decoration: underline;
+}
+
+/* =========================================
+   RODAPÉ PÚBLICO
+========================================= */
+
+.cc-pagina .cc-footer {
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 28px 24px;
+
+    border-top: 3px solid var(--cc-laranja);
+
+    background: var(--cc-azul);
+    color: #ffffff;
+
+    animation:
+        ccFadeIn 0.6s ease-out;
+}
+
+.cc-pagina .cc-footer-conteudo {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    width: 100%;
+    max-width: 1160px;
+
+    margin: 0 auto;
+}
+
+.cc-pagina .cc-footer img {
+    display: block;
+
+    width: 185px;
+    max-width: 100%;
+    max-height: 75px;
+
+    object-fit: contain;
+
+    transition: transform 0.25s ease;
+}
+
+.cc-pagina .cc-footer a:hover img {
+    transform: scale(1.04);
+}
+
+.cc-pagina .cc-footer-texto {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 4px;
+
+    text-align: right;
+}
+
+.cc-pagina .cc-footer-texto strong {
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.cc-pagina .cc-footer-texto span {
+    color: #d5daea;
+
+    font-size: 13px;
+}
+
+/* =========================================
+   ACESSIBILIDADE
+========================================= */
+
+.cc-pagina button:focus-visible,
+.cc-pagina a:focus-visible {
+    outline: 2px solid var(--cc-laranja);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   INTEGRAÇÃO COM LAYOUT COMPARTILHADO
+========================================= */
+
+.integra-layout .cc-pagina {
+    display: flex;
+
+    flex-direction: column;
+
+    width: 100%;
+    height: auto;
+
+    min-width: 0;
+    min-height: 100%;
+
+    overflow: visible;
+}
+
+.integra-layout .cc-pagina .cc-main {
+    position: relative;
+
+    inset: auto;
+
+    width: 100%;
+    max-width: 1050px;
+
+    height: auto;
+    min-height: 0;
+
+    margin: 0 auto;
+
+    overflow: visible;
+}
+
+/* =========================================
+   USUÁRIO AUTENTICADO
+========================================= */
+
+.cc-pagina.cc-autenticada .cc-main {
+    padding: 28px 30px 35px;
+}
+
+.cc-pagina.cc-autenticada .cc-main h1 {
+    font-size: 28px;
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (min-width: 701px) and (max-width: 1200px) {
+
+    .cc-pagina.cc-autenticada .cc-main {
+        padding: 25px 20px 30px;
+    }
+
+    .cc-pagina .cc-main h1 {
+        font-size: 28px;
+    }
+
+    .cc-pagina .cc-card,
+    .cc-pagina .cc-scanner-painel {
+        padding: 20px;
+    }
+
+    .cc-pagina .cc-icone-principal {
+        width: 68px;
+        height: 68px;
+    }
+
+    .cc-pagina .cc-dados {
+        grid-template-columns:
+            repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    /* CABEÇALHO PÚBLICO */
+
+    .cc-pagina .cc-topo {
+        gap: 15px;
+
+        padding: 14px 18px;
+    }
+
+    .cc-pagina .cc-topo img {
+        width: 165px;
+    }
+
+    .cc-pagina .cc-topo nav {
+        gap: 14px;
+    }
+
+    .cc-pagina .cc-topo a {
+        font-size: 13px;
+    }
+
+    /* CONTEÚDO */
+
+    .cc-pagina .cc-main,
+    .cc-pagina.cc-autenticada .cc-main {
+        width: 100%;
+
+        padding: 22px 15px 25px;
+    }
+
+    /* CABEÇALHO DA FERRAMENTA */
+
+    .cc-pagina .cc-cabecalho-ferramenta {
+        align-items: flex-start;
+
+        gap: 12px;
+
+        margin-bottom: 22px;
+    }
+
+    .cc-pagina .cc-icone-principal {
+        width: 52px;
+        height: 52px;
+
+        border-radius: 12px;
+    }
+
+    .cc-pagina .cc-icone-principal > svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    .cc-pagina .cc-etiqueta {
+        font-size: 9px;
+
+        letter-spacing: 1px;
+    }
+
+    .cc-pagina .cc-main h1,
+    .cc-pagina.cc-autenticada .cc-main h1 {
+        font-size: 23px;
+    }
+
+    .cc-pagina .cc-sub {
+        font-size: 13px;
+    }
+
+    .cc-pagina .cc-voltar {
+        margin-bottom: 18px;
+
+        font-size: 13px;
+    }
+
+    /* CARTÕES */
+
+    .cc-pagina .cc-card,
+    .cc-pagina .cc-scanner-painel {
+        margin-bottom: 18px;
+        padding: 16px;
+    }
+
+    .cc-pagina .cc-card label {
+        font-size: 13px;
+    }
+
+    /* CAMPO DA CHAVE */
+
+    .cc-pagina .cc-card input {
+        height: 48px;
+
+        padding: 10px 36px 10px 40px;
+
+        font-size: 13px;
+    }
+
+    .cc-pagina .cc-card input::placeholder {
+        font-size: 12px;
+    }
+
+    .cc-pagina .cc-input-icone {
+        left: 11px;
+
+        width: 19px;
+        height: 19px;
+    }
+
+    .cc-pagina .cc-input-check {
+        right: 10px;
+
+        width: 18px;
+        height: 18px;
+    }
+
+    /* CONTADOR */
+
+    .cc-pagina .cc-info {
+        flex-direction: column;
+
+        gap: 6px;
+
+        font-size: 12px;
+    }
+
+    .cc-pagina .cc-info span:last-child {
+        text-align: left;
+    }
+
+    /* BOTÕES */
+
+    .cc-pagina .cc-acoes {
+        gap: 8px;
+
+        margin-top: 18px;
+    }
+
+    .cc-pagina .cc-acoes button {
+        min-height: 42px;
+
+        padding: 10px 15px;
+
+        font-size: 13px;
+    }
+
+    .cc-pagina .cc-botao-consultar {
+        flex: 1;
+    }
+
+    /* SCANNER DIGITAL */
+
+    .cc-pagina .cc-scanner-cabecalho {
+        gap: 9px;
+
+        margin-bottom: 16px;
+    }
+
+    .cc-pagina .cc-scanner-icone {
+        width: 40px;
+        height: 40px;
+    }
+
+    .cc-pagina .cc-scanner-icone svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .cc-pagina .cc-scanner-cabecalho h3 {
+        font-size: 14px;
+    }
+
+    .cc-pagina .cc-scanner-cabecalho p {
+        font-size: 11px;
+    }
+
+    .cc-pagina .cc-scanner-status {
+        font-size: 10px;
+    }
+
+    .cc-pagina .cc-scanner-area {
+        height: 110px;
+    }
+
+    .cc-pagina .cc-scanner-barras {
+        width: 85%;
+
+        height: 60px;
+
+        gap: 2px;
+    }
+
+    .cc-pagina .cc-scanner-canto {
+        width: 17px;
+        height: 17px;
+    }
+
+    .cc-pagina .cc-scanner-chave {
+        font-size: 10px;
+
+        letter-spacing: 0.2px;
+    }
+
+    .cc-pagina .cc-scanner-rodape {
+        font-size: 12px;
+    }
+
+    /* RESULTADO */
+
+    .cc-pagina .cc-resultado-titulo {
+        gap: 10px;
+    }
+
+    .cc-pagina .cc-resultado-titulo h2 {
+        font-size: 18px;
+    }
+
+    .cc-pagina .cc-resultado-icone {
+        width: 42px;
+        height: 42px;
+    }
+
+    .cc-pagina .cc-resultado-icone svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    .cc-pagina .cc-resultado-etiqueta {
+        font-size: 9px;
+    }
+
+    .cc-pagina .cc-resultado-mensagem {
+        font-size: 13px;
+    }
+
+    .cc-pagina .cc-chave-consultada {
+        padding: 12px;
+    }
+
+    .cc-pagina .cc-chave-consultada strong {
+        font-size: 12px;
+    }
+
+    /* DADOS */
+
+    .cc-pagina .cc-dados {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+
+        margin-top: 15px;
+    }
+
+    .cc-pagina .cc-dados > div {
+        padding: 12px;
+    }
+
+    .cc-pagina .cc-dados dt {
+        font-size: 11px;
+    }
+
+    .cc-pagina .cc-dados dd {
+        font-size: 13px;
+    }
+
+    /* AVISO */
+
+    .cc-pagina .cc-aviso {
+        gap: 8px;
+
+        padding: 12px;
+    }
+
+    .cc-pagina .cc-aviso p {
+        font-size: 12px;
+    }
+
+    /* RODAPÉ */
+
+    .cc-pagina .cc-footer {
+        padding: 24px 16px;
+    }
+
+    .cc-pagina .cc-footer-conteudo {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 15px;
+    }
+
+    .cc-pagina .cc-footer img {
+        width: 155px;
+    }
+
+    .cc-pagina .cc-footer-texto {
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .cc-pagina .cc-footer-texto strong {
+        font-size: 14px;
+    }
+
+    .cc-pagina .cc-footer-texto span {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   CELULARES ESTREITOS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .cc-pagina .cc-main,
+    .cc-pagina.cc-autenticada .cc-main {
+        padding: 18px 12px 25px;
+    }
+
+    .cc-pagina .cc-main h1,
+    .cc-pagina.cc-autenticada .cc-main h1 {
+        font-size: 20px;
+    }
+
+    .cc-pagina .cc-card,
+    .cc-pagina .cc-scanner-painel {
+        padding: 13px;
+    }
+
+    .cc-pagina .cc-card input {
+        font-size: 12px;
+    }
+
+    .cc-pagina .cc-card input::placeholder {
+        font-size: 11px;
+    }
+
+    .cc-pagina .cc-dados {
+        grid-template-columns:
+            minmax(0, 1fr);
+    }
+
+    .cc-pagina .cc-acoes button {
+        padding: 10px 12px;
+
+        font-size: 12px;
+    }
+
+    .cc-pagina .cc-scanner-status {
+        margin-left: 49px;
+    }
+
+    .cc-pagina .cc-scanner-area {
+        height: 100px;
+    }
+
+}
+
+/* =========================================
+   ACESSIBILIDADE
+   REDUÇÃO DE MOVIMENTOS
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cc-pagina *,
+    .cc-pagina *::before,
+    .cc-pagina *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .cc-pagina *:hover {
+        transform: none !important;
+    }
+
+    .cc-pagina .cc-icone-brilho {
+        display: none;
+    }
+
+    .cc-pagina .cc-scanner-linha,
+    .cc-pagina .cc-scanner-luz {
+        left: 50%;
+    }
+
+}

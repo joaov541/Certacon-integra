@@ -3552,23 +3552,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\44788197855\\.nuget\\packages\\": {},
+    "C:\\Users\\54198904880\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
+      "projectUniqueName": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
       "projectName": "ProjetoCertacon",
-      "projectPath": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
-      "packagesPath": "C:\\Users\\44788197855\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\obj\\",
+      "projectPath": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
+      "packagesPath": "C:\\Users\\54198904880\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\44788197855\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\54198904880\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

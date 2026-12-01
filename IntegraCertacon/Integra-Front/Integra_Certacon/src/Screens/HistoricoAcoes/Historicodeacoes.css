@@ -1,0 +1,1733 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+.pagina-historico {
+    --historico-azul: #1d2e68;
+    --historico-laranja: #ff8500;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 100%;
+
+    background: #f3f7fd;
+    color: #252525;
+
+    font-family: Arial, sans-serif;
+}
+
+.pagina-historico * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   ÁREA PRINCIPAL
+========================================= */
+
+.pagina-historico .principal-historico {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+    width: 100%;
+    height: auto;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: 0;
+
+    overflow: visible;
+}
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+
+.pagina-historico .conteudo-historico {
+    position: relative;
+
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+
+    padding: 40px 35px;
+
+    overflow: visible;
+}
+
+/* =========================================
+   CABEÇALHO DA PÁGINA
+========================================= */
+
+.pagina-historico .cabecalho-historico {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    width: 100%;
+
+    margin-bottom: 28px;
+}
+
+.pagina-historico .conteudo-historico h1 {
+    margin: 0;
+
+    color: var(--historico-azul);
+
+    font-size: 27px;
+    font-weight: 600;
+}
+
+/* =========================================
+   BOTÃO VOLTAR
+========================================= */
+
+.pagina-historico .voltar-historico {
+    display: inline-flex;
+
+    align-items: center;
+    align-self: flex-start;
+
+    gap: 7px;
+
+    width: fit-content;
+
+    margin-bottom: 15px;
+
+    color: var(--historico-azul);
+
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.pagina-historico .voltar-historico:hover {
+    color: var(--historico-laranja);
+}
+
+/* =========================================
+   BOTÃO ATUALIZAR
+========================================= */
+
+.pagina-historico .botao-atualizar-historico {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    min-width: 110px;
+    height: 36px;
+
+    padding: 0 12px;
+
+    border: 1px solid #bac9df;
+    border-radius: 7px;
+
+    background: #fff;
+    color: var(--historico-azul);
+
+    font-family: inherit;
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+.pagina-historico .botao-atualizar-historico:hover:not(:disabled) {
+    background: #e7eef9;
+}
+
+/* =========================================
+   PESQUISA
+========================================= */
+
+.pagina-historico .pesquisa-historico {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    width: 100%;
+    max-width: 555px;
+
+    height: 42px;
+
+    margin-bottom: 24px;
+    padding: 0 13px;
+
+    border: 1px solid #c3ccd9;
+    border-radius: 7px;
+
+    background: #fff;
+}
+
+.pagina-historico .pesquisa-historico img {
+    display: block;
+
+    flex-shrink: 0;
+
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+}
+
+.pagina-historico .pesquisa-historico input {
+    flex: 1;
+
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+
+    padding: 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+    color: #333;
+
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.pagina-historico .pesquisa-historico input::placeholder {
+    color: #777;
+}
+
+.pagina-historico .pesquisa-historico:focus-within {
+    border-color: var(--historico-azul);
+}
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.pagina-historico .filtros-historico {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: flex-end;
+
+    gap: 14px;
+
+    width: 100%;
+
+    margin-bottom: 25px;
+}
+
+.pagina-historico .campo-filtro {
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.pagina-historico .campo-filtro label {
+    color: var(--historico-azul);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =========================================
+   LARGURAS DOS FILTROS
+========================================= */
+
+.pagina-historico .periodo-filtro {
+    flex: 1 1 300px;
+}
+
+.pagina-historico .perfil-filtro,
+.pagina-historico .usuario-filtro,
+.pagina-historico .tipo-filtro {
+    flex: 1 1 180px;
+}
+
+/* =========================================
+   INPUTS E SELECTS
+========================================= */
+
+.pagina-historico .campo-filtro input,
+.pagina-historico .campo-filtro select {
+    width: 100%;
+    height: 44px;
+
+    min-width: 0;
+
+    padding: 0 10px;
+
+    border: 1px solid #999;
+    border-radius: 8px;
+
+    outline: none;
+
+    background: #fff;
+    color: #333;
+
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.pagina-historico .campo-filtro input:focus,
+.pagina-historico .campo-filtro select:focus {
+    border-color: var(--historico-azul);
+
+    box-shadow:
+        0 0 0 2px rgba(29, 46, 104, 0.08);
+}
+
+.pagina-historico .campo-filtro select:disabled {
+    background: #e9edf3;
+
+    cursor: not-allowed;
+}
+
+/* =========================================
+   SELECT PERSONALIZADO
+========================================= */
+
+.pagina-historico .select-personalizado {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    height: 44px;
+
+    min-width: 0;
+}
+
+.pagina-historico .select-personalizado select {
+    display: block;
+
+    width: 100%;
+    height: 44px;
+
+    padding: 0 35px 0 10px;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+
+    background-image: none !important;
+
+    cursor: pointer;
+}
+
+.pagina-historico .select-personalizado select::-ms-expand {
+    display: none;
+}
+
+.pagina-historico .select-personalizado img {
+    position: absolute;
+
+    top: 50%;
+    right: 12px;
+
+    width: 18px;
+    height: 18px;
+
+    object-fit: contain;
+
+    transform: translateY(-50%);
+
+    pointer-events: none;
+}
+
+/* =========================================
+   CALENDÁRIO DO PERÍODO
+========================================= */
+
+.pagina-historico .campos-periodo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    width: 100%;
+}
+
+.pagina-historico .campo-data {
+    position: relative;
+
+    display: flex;
+    flex: 1 1 0;
+
+    align-items: center;
+
+    min-width: 0;
+}
+
+.pagina-historico .campo-data input {
+    width: 100%;
+    height: 44px;
+
+    padding: 0 25px 0 7px;
+
+    border: 1px solid #999;
+    border-radius: 8px;
+
+    background: #fff;
+    color: #333;
+
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.pagina-historico .campo-data img {
+    position: absolute;
+
+    right: 6px;
+
+    width: 16px;
+    height: 16px;
+
+    object-fit: contain;
+
+    pointer-events: none;
+}
+
+.pagina-historico .campo-data input::-webkit-calendar-picker-indicator {
+    position: absolute;
+
+    right: 0;
+
+    width: 25px;
+    height: 100%;
+
+    margin: 0;
+
+    opacity: 0;
+
+    cursor: pointer;
+}
+
+.pagina-historico .campos-periodo > span {
+    flex-shrink: 0;
+
+    color: #777;
+
+    font-size: 12px;
+}
+
+/* =========================================
+   BOTÕES DOS FILTROS
+========================================= */
+
+.pagina-historico .botoes-filtros-historico {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+.pagina-historico .botao-buscar-historico,
+.pagina-historico .botao-limpar-historico {
+    min-width: 100px;
+    height: 44px;
+
+    padding: 0 14px;
+
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+/* BUSCAR */
+
+.pagina-historico .botao-buscar-historico {
+    border: 1px solid var(--historico-azul);
+
+    background: var(--historico-azul);
+    color: #fff;
+}
+
+.pagina-historico .botao-buscar-historico:hover:not(:disabled) {
+    background: #293f89;
+}
+
+/* LIMPAR */
+
+.pagina-historico .botao-limpar-historico {
+    border: 1px solid #aab7cc;
+
+    background: #fff;
+    color: var(--historico-azul);
+}
+
+.pagina-historico .botao-limpar-historico:hover:not(:disabled) {
+    background: #e8eef8;
+}
+
+/* =========================================
+   MENSAGENS E ERROS
+========================================= */
+
+.pagina-historico .historico-aviso {
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    width: 100%;
+
+    margin-bottom: 20px;
+    padding: 14px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+.pagina-historico .historico-aviso.erro {
+    border: 1px solid #e7b4b4;
+
+    background: #fff2f2;
+    color: #a52b2b;
+}
+
+.pagina-historico .historico-aviso p {
+    margin: 0;
+}
+
+.pagina-historico .historico-aviso button {
+    height: 36px;
+
+    font-size: 12px;
+}
+
+/* =========================================
+   INFORMAÇÕES DA LISTAGEM
+========================================= */
+
+.pagina-historico .historico-informacoes-lista {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 12px;
+
+    color: #687386;
+
+    font-size: 12px;
+}
+
+/* =========================================
+   TABELA DE HISTÓRICO
+========================================= */
+
+.pagina-historico .tabela-historico {
+    width: 100%;
+    min-width: 0;
+
+    overflow-x: auto;
+}
+
+.pagina-historico .tabela-historico table {
+    width: 100%;
+    min-width: 600px;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    color: #111;
+
+    font-size: 13px;
+}
+
+/* =========================================
+   CABEÇALHO DA TABELA
+========================================= */
+
+.pagina-historico .tabela-historico thead th {
+    height: 40px;
+
+    padding: 9px 12px;
+
+    border-top: 1px solid #777;
+    border-bottom: 1px solid #777;
+
+    background: #e8f2fc;
+    color: var(--historico-azul);
+
+    text-align: left;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pagina-historico .tabela-historico thead th:first-child {
+    border-left: 1px solid #777;
+    border-top-left-radius: 8px;
+}
+
+.pagina-historico .tabela-historico thead th:last-child {
+    border-right: 1px solid #777;
+    border-top-right-radius: 8px;
+}
+
+/* =========================================
+   LARGURAS DAS COLUNAS
+========================================= */
+
+.pagina-historico .tabela-historico th:nth-child(1) {
+    width: 18%;
+}
+
+.pagina-historico .tabela-historico th:nth-child(2) {
+    width: 21%;
+}
+
+.pagina-historico .tabela-historico th:nth-child(3) {
+    width: 24%;
+}
+
+.pagina-historico .tabela-historico th:nth-child(4) {
+    width: 37%;
+}
+
+/* =========================================
+   LINHAS DA TABELA
+========================================= */
+
+.pagina-historico .tabela-historico tbody td {
+    height: 45px;
+
+    padding: 9px 12px;
+
+    border-bottom: 1px solid #aab3bf;
+
+    background: #f3f7fd;
+
+    vertical-align: middle;
+
+    overflow-wrap: anywhere;
+
+    line-height: 1.5;
+}
+
+.pagina-historico .tabela-historico tbody td:first-child {
+    border-left: 1px solid #aab3bf;
+}
+
+.pagina-historico .tabela-historico tbody td:last-child {
+    border-right: 1px solid #aab3bf;
+}
+
+.pagina-historico .tabela-historico tbody tr:last-child td:first-child {
+    border-bottom-left-radius: 8px;
+}
+
+.pagina-historico .tabela-historico tbody tr:last-child td:last-child {
+    border-bottom-right-radius: 8px;
+}
+
+.pagina-historico .tabela-historico tbody tr:hover td {
+    background: #eaf1fa;
+}
+
+/* =========================================
+   IDENTIFICAÇÃO DO TIPO DE AÇÃO
+========================================= */
+
+.pagina-historico .historico-tipo-acao {
+    display: inline-block;
+
+    max-width: 100%;
+
+    padding: 5px 8px;
+
+    border-radius: 6px;
+
+    background: #dceaf7;
+    color: #315ba8;
+
+    font-size: 11px;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   LISTAGEM VAZIA
+========================================= */
+
+.pagina-historico .sem-acoes {
+    height: 60px !important;
+
+    padding: 20px !important;
+
+    color: #777;
+
+    text-align: center !important;
+}
+
+/* =========================================
+   RODAPÉ DA LISTAGEM
+========================================= */
+
+.pagina-historico .rodape-historico {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    width: 100%;
+
+    margin-top: 28px;
+    padding: 5px 0;
+}
+
+.pagina-historico .historico-info-pagina {
+    color: #687386;
+
+    font-size: 12px;
+}
+
+/* =========================================
+   PAGINAÇÃO
+========================================= */
+
+.pagina-historico .paginacao-historico {
+    display: flex;
+
+    align-items: center;
+    justify-content: flex-end;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+.pagina-historico .paginacao-historico button {
+    min-width: 35px;
+    height: 35px;
+
+    padding: 0 8px;
+
+    border: 1px solid #777;
+    border-radius: 8px;
+
+    background: #fff;
+    color: #111;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.pagina-historico .paginacao-historico button:hover:not(:disabled) {
+    background: #e7eef9;
+}
+
+.pagina-historico .paginacao-historico button.pagina-ativa {
+    border-color: var(--historico-azul);
+
+    background: var(--historico-azul);
+    color: #fff;
+}
+
+/* =========================================
+   ESTADOS DESABILITADOS
+========================================= */
+
+.pagina-historico button:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+.pagina-historico button:focus-visible {
+    outline: 2px solid var(--historico-laranja);
+    outline-offset: 2px;
+}
+
+/* =========================================
+   INTEGRAÇÃO COM LAYOUT COMPARTILHADO
+========================================= */
+
+.integra-layout .pagina-historico {
+    width: 100%;
+    height: auto;
+
+    min-width: 0;
+    min-height: 100%;
+
+    overflow: visible;
+}
+
+.integra-layout .pagina-historico .principal-historico {
+    width: 100%;
+    height: auto;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: 0;
+
+    overflow: visible;
+}
+
+.integra-layout .pagina-historico .conteudo-historico {
+    position: relative;
+
+    inset: auto;
+
+    width: 100%;
+    height: auto;
+
+    min-width: 0;
+    min-height: 0;
+
+    margin: 0;
+
+    overflow: visible;
+}
+
+/* =========================================
+   TABLETS
+   701PX ATÉ 1200PX
+========================================= */
+
+@media (min-width: 701px) and (max-width: 1200px) {
+
+    .pagina-historico .conteudo-historico {
+        padding: 28px 22px 30px;
+    }
+
+    .pagina-historico .conteudo-historico h1 {
+        font-size: 25px;
+    }
+
+    .pagina-historico .cabecalho-historico {
+        margin-bottom: 24px;
+    }
+
+    /* FILTROS */
+
+    .pagina-historico .filtros-historico {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 14px;
+    }
+
+    .pagina-historico .campo-filtro {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .pagina-historico .periodo-filtro {
+        grid-column: 1 / -1;
+    }
+
+    .pagina-historico .campo-filtro input,
+    .pagina-historico .campo-filtro select,
+    .pagina-historico .select-personalizado {
+        height: 40px;
+    }
+
+    .pagina-historico .botao-buscar-historico,
+    .pagina-historico .botao-limpar-historico {
+        flex: 1;
+
+        min-width: 0;
+        height: 40px;
+
+        font-size: 13px;
+    }
+
+    /* TABELA */
+
+    .pagina-historico .tabela-historico table {
+        min-width: 600px;
+    }
+
+    .pagina-historico .tabela-historico thead th,
+    .pagina-historico .tabela-historico tbody td {
+        padding: 8px;
+
+        font-size: 12px;
+    }
+
+    .pagina-historico .historico-tipo-acao {
+        font-size: 10px;
+    }
+
+}
+
+/* =========================================
+   MOBILE
+   ATÉ 700PX
+========================================= */
+
+@media (max-width: 700px) {
+
+    .pagina-historico {
+        width: 100%;
+        height: auto;
+
+        min-height: 100%;
+
+        overflow: visible;
+    }
+
+    .pagina-historico .principal-historico {
+        width: 100%;
+        height: auto;
+
+        min-width: 0;
+        min-height: 0;
+
+        padding: 0;
+
+        overflow: visible;
+    }
+
+    .pagina-historico .conteudo-historico {
+        width: 100%;
+
+        padding: 18px 14px 25px;
+    }
+
+    /* VOLTAR */
+
+    .pagina-historico .voltar-historico {
+        margin-bottom: 15px;
+
+        font-size: 13px;
+    }
+
+    /* CABEÇALHO */
+
+    .pagina-historico .cabecalho-historico {
+        gap: 10px;
+
+        margin-bottom: 20px;
+    }
+
+    .pagina-historico .conteudo-historico h1 {
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .pagina-historico .botao-atualizar-historico {
+        min-width: 90px;
+        height: 33px;
+
+        padding: 0 8px;
+
+        font-size: 11px;
+    }
+
+    /* PESQUISA */
+
+    .pagina-historico .pesquisa-historico {
+        width: 100%;
+        max-width: none;
+
+        height: 39px;
+
+        margin-bottom: 20px;
+    }
+
+    .pagina-historico .pesquisa-historico img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .pagina-historico .pesquisa-historico input {
+        font-size: 12px;
+    }
+
+    /* FILTROS */
+
+    .pagina-historico .filtros-historico {
+        display: flex;
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 14px;
+
+        width: 100%;
+
+        margin-bottom: 22px;
+    }
+
+    .pagina-historico .campo-filtro,
+    .pagina-historico .periodo-filtro,
+    .pagina-historico .perfil-filtro,
+    .pagina-historico .usuario-filtro,
+    .pagina-historico .tipo-filtro {
+        flex: 0 0 auto;
+
+        width: 100%;
+        min-width: 0;
+
+        gap: 7px;
+    }
+
+    .pagina-historico .campo-filtro label {
+        font-size: 14px;
+    }
+
+    .pagina-historico .campo-filtro input,
+    .pagina-historico .campo-filtro select,
+    .pagina-historico .select-personalizado {
+        height: 40px;
+
+        font-size: 13px;
+    }
+
+    .pagina-historico .campo-data input {
+        font-size: 12px;
+    }
+
+    /* BOTÕES */
+
+    .pagina-historico .botoes-filtros-historico {
+        width: 100%;
+
+        gap: 10px;
+    }
+
+    .pagina-historico .botao-buscar-historico,
+    .pagina-historico .botao-limpar-historico {
+        flex: 1;
+
+        width: auto;
+        min-width: 0;
+
+        height: 40px;
+
+        font-size: 14px;
+    }
+
+    /* MENSAGENS */
+
+    .pagina-historico .historico-aviso {
+        padding: 12px;
+
+        font-size: 12px;
+    }
+
+    .pagina-historico .historico-informacoes-lista {
+        font-size: 11px;
+    }
+
+    /* =====================================
+       TABELA EM FORMATO DE CARDS
+    ===================================== */
+
+    .pagina-historico .tabela-historico {
+        display: block;
+
+        width: 100%;
+
+        overflow: visible;
+    }
+
+    .pagina-historico .tabela-historico table {
+        display: block;
+
+        width: 100%;
+        min-width: 0;
+
+        border: none;
+
+        font-size: 12px;
+    }
+
+    .pagina-historico .tabela-historico thead {
+        display: none;
+    }
+
+    .pagina-historico .tabela-historico tbody {
+        display: flex;
+        flex-direction: column;
+
+        gap: 13px;
+
+        width: 100%;
+    }
+
+    .pagina-historico .tabela-historico tbody tr {
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        grid-template-areas:
+            "data acao"
+            "usuario usuario"
+            "descricao descricao";
+
+        align-items: start;
+
+        gap: 10px;
+
+        width: 100%;
+        min-width: 0;
+
+        padding: 12px;
+
+        border: 1px solid #d5dce5;
+        border-radius: 9px;
+
+        background: #fff;
+
+        box-shadow:
+            0 2px 5px rgba(0, 0, 0, 0.10);
+    }
+
+    .pagina-historico .tabela-historico tbody tr td:nth-child(n) {
+        display: flex;
+        flex-direction: column;
+
+        width: auto;
+        min-width: 0;
+
+        height: auto;
+
+        padding: 0;
+
+        border: none;
+        border-radius: 0;
+
+        background: transparent;
+
+        overflow-wrap: anywhere;
+    }
+
+    /* DATA */
+
+    .pagina-historico .tabela-historico tbody td:nth-child(1) {
+        grid-area: data;
+
+        color: #7d8998;
+
+        font-size: 12px;
+    }
+
+    /* USUÁRIO */
+
+    .pagina-historico .tabela-historico tbody td:nth-child(2) {
+        grid-area: usuario;
+
+        color: #111;
+
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    .pagina-historico .tabela-historico tbody td:nth-child(2)::before {
+        content: "Usuário";
+
+        display: block;
+
+        margin-bottom: 3px;
+
+        color: #687386;
+
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+    /* AÇÃO */
+
+    .pagina-historico .tabela-historico tbody td:nth-child(3) {
+        grid-area: acao;
+
+        justify-self: end;
+        align-self: start;
+
+        max-width: 100%;
+
+        text-align: center;
+    }
+
+    .pagina-historico .historico-tipo-acao {
+        padding: 4px 6px;
+
+        font-size: 10px;
+    }
+
+    /* DESCRIÇÃO */
+
+    .pagina-historico .tabela-historico tbody tr td:nth-child(4) {
+        grid-area: descricao;
+
+        padding-top: 9px;
+
+        border-top: 1px solid #dce3ed;
+
+        color: #333;
+
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .pagina-historico .tabela-historico tbody td:nth-child(4)::before {
+        content: "Descrição";
+
+        display: block;
+
+        margin-bottom: 3px;
+
+        color: #687386;
+
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+    /* LISTAGEM VAZIA */
+
+    .pagina-historico .tabela-historico tbody tr:has(.sem-acoes) {
+        display: block;
+
+        padding: 12px;
+    }
+
+    .pagina-historico .tabela-historico tbody tr td.sem-acoes {
+        display: block;
+
+        width: 100%;
+
+        height: auto !important;
+
+        padding: 15px !important;
+
+        text-align: center !important;
+    }
+
+    /* RODAPÉ E PAGINAÇÃO */
+
+    .pagina-historico .rodape-historico {
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 12px;
+
+        margin-top: 20px;
+    }
+
+    .pagina-historico .paginacao-historico {
+        justify-content: center;
+
+        gap: 7px;
+    }
+
+    .pagina-historico .paginacao-historico button {
+        min-width: 32px;
+        height: 32px;
+
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   CELULARES ESTREITOS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .pagina-historico .conteudo-historico {
+        padding: 15px 10px 20px;
+    }
+
+    .pagina-historico .conteudo-historico h1 {
+        font-size: 19px;
+    }
+
+    .pagina-historico .campo-data input {
+        padding-left: 5px;
+
+        font-size: 11px;
+    }
+
+    .pagina-historico .campo-data img {
+        width: 14px;
+        height: 14px;
+    }
+
+    .pagina-historico .tabela-historico tbody tr {
+        gap: 8px;
+
+        padding: 10px;
+    }
+
+    .pagina-historico .historico-tipo-acao {
+        font-size: 9px;
+    }
+
+    .pagina-historico .paginacao-historico {
+        gap: 5px;
+    }
+
+    .pagina-historico .paginacao-historico button {
+        min-width: 29px;
+        height: 29px;
+
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   AUDIT WORKSPACE — REFINAMENTO VISUAL
+========================================= */
+
+.pagina-historico {
+    background: #f3f6fc;
+    color: #24334b;
+}
+
+.pagina-historico .conteudo-historico {
+    padding: 26px 30px 32px;
+    max-width: 1600px;
+}
+
+.pagina-historico .cabecalho-historico {
+    margin-bottom: 22px;
+}
+
+.pagina-historico .historico-titulo {
+    min-width: 0;
+}
+
+.pagina-historico .historico-sobretitulo {
+    display: block;
+    margin-bottom: 8px;
+    color: #62748e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.pagina-historico .conteudo-historico h1 {
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.pagina-historico .historico-titulo p {
+    margin: 8px 0 0;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.pagina-historico .historico-titulo::after {
+    content: "";
+    display: block;
+    width: 38px;
+    height: 3px;
+    margin-top: 13px;
+    border-radius: 3px;
+    background: var(--historico-laranja);
+}
+
+.pagina-historico .historico-formulario {
+    padding: 17px;
+    margin-bottom: 22px;
+    border: 1px solid #dfe6f0;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.pagina-historico .historico-filtros-titulo {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    margin-bottom: 13px;
+    color: var(--historico-azul);
+    font-size: 14px;
+}
+
+.pagina-historico .historico-filtros-titulo span {
+    color: #64748b;
+    font-size: 11px;
+}
+
+.pagina-historico .pesquisa-historico {
+    max-width: none;
+    margin-bottom: 15px;
+    background: #f8fafd;
+    border-color: #dce3ee;
+}
+
+.pagina-historico .filtros-historico {
+    margin-bottom: 0;
+    gap: 11px;
+}
+
+.pagina-historico .campo-filtro {
+    gap: 6px;
+}
+
+.pagina-historico .campo-filtro label {
+    font-size: 12px;
+}
+
+.pagina-historico .campo-filtro input,
+.pagina-historico .campo-filtro select {
+    border-color: #d5deeb;
+    border-radius: 8px;
+    color: #334155;
+}
+
+.pagina-historico .select-personalizado img {
+    width: 12px;
+    height: 12px;
+    opacity: 0.65;
+}
+
+.pagina-historico button,
+.pagina-historico .voltar-historico,
+.pagina-historico .pesquisa-historico,
+.pagina-historico .campo-filtro input,
+.pagina-historico .campo-filtro select {
+    transition: background 180ms, border-color 180ms, box-shadow 180ms, color 180ms, transform 180ms;
+}
+
+.pagina-historico button:not(:disabled):active {
+    transform: scale(0.97);
+}
+
+.pagina-historico .voltar-historico:hover {
+    transform: translateX(-3px);
+}
+
+.pagina-historico .pesquisa-historico:focus-within {
+    border-color: #8298c0;
+    box-shadow: 0 0 0 3px #e9eff9;
+}
+
+.pagina-historico .botao-atualizar-historico {
+    height: 40px;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+.pagina-historico .botao-atualizar-historico > span {
+    display: inline-block;
+    font-size: 19px;
+    line-height: 1;
+}
+
+.pagina-historico .historico-giro {
+    animation: historicoGiro 900ms linear infinite;
+}
+
+.pagina-historico .historico-informacoes-lista > span:first-child {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.pagina-historico .historico-informacoes-lista strong {
+    color: var(--historico-azul);
+    font-size: 15px;
+}
+
+.pagina-historico .historico-contagem {
+    padding: 4px 8px;
+    border-radius: 5px;
+    background: #e7edf7;
+    color: #43577a;
+    font-size: 11px;
+}
+
+.pagina-historico .historico-usuario {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    font-weight: 600;
+}
+
+.pagina-historico .historico-avatar {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 33px;
+    height: 33px;
+    border-radius: 50%;
+    background: #e8eef9;
+    color: #314c83;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.pagina-historico .historico-tipo-acao {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    padding: 5px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.pagina-historico .historico-tipo-acao::before {
+    content: "";
+    flex-shrink: 0;
+    width: 6px;
+    height: 6px;
+    align-self: center;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.pagina-historico .acao-positiva {
+    background: #e5f4ec;
+    color: #246b48;
+}
+
+.pagina-historico .acao-atencao {
+    background: #fcebec;
+    color: #a13740;
+}
+
+.pagina-historico .acao-aviso {
+    background: #fff0df;
+    color: #935413;
+}
+
+.pagina-historico .acao-neutra {
+    background: #e8effb;
+    color: #31558d;
+}
+
+.pagina-historico .historico-codigo {
+    display: block;
+    margin-top: 5px;
+    color: #64748b;
+    font-size: 9px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.pagina-historico .tabela-historico tbody tr {
+    animation: historicoEntrada 360ms ease-out both;
+    animation-delay: var(--historico-atraso, 0ms);
+}
+
+.pagina-historico .historico-skeleton {
+    display: grid;
+    gap: 9px;
+    margin: 14px auto 0;
+    max-width: 760px;
+}
+
+.pagina-historico .historico-skeleton span {
+    height: 25px;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #e9eef6, #f5f7fb, #e9eef6);
+    background-size: 200% 100%;
+    animation: historicoSkeleton 1.5s linear infinite;
+}
+
+.pagina-historico .paginacao-historico button {
+    border-color: #d5deeb;
+}
+
+.pagina-historico .rodape-historico {
+    margin-top: 18px;
+}
+
+@keyframes historicoGiro {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes historicoEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes historicoSkeleton {
+    to { background-position: -200% 0; }
+}
+
+@media (min-width: 701px) {
+    .pagina-historico .tabela-historico {
+        border: 1px solid #dfe6ef;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 4px 16px rgba(29, 46, 104, 0.035);
+    }
+
+    .pagina-historico .tabela-historico table {
+        table-layout: fixed;
+    }
+
+    .pagina-historico .tabela-historico thead th:nth-child(n) {
+        height: 43px;
+        border: none;
+        border-bottom: 1px solid #dfe6ef;
+        border-radius: 0;
+        background: #eaf0f8;
+        font-size: 11px;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+    }
+
+    .pagina-historico .tabela-historico tbody td:nth-child(n) {
+        height: 62px;
+        padding: 12px;
+        border: none;
+        border-bottom: 1px solid #e8edf5;
+        border-radius: 0;
+        background: #fff;
+        transition: background 160ms, box-shadow 160ms;
+    }
+
+    .pagina-historico .tabela-historico tbody tr:nth-child(even) td {
+        background: #f9fbfe;
+    }
+
+    .pagina-historico .tabela-historico tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    .pagina-historico .tabela-historico tbody tr:hover td {
+        background: #eff4fc;
+    }
+
+    .pagina-historico .tabela-historico tbody tr:hover td:first-child {
+        box-shadow: inset 3px 0 var(--historico-laranja);
+    }
+
+    .pagina-historico .tabela-historico tbody td:first-child {
+        font-variant-numeric: tabular-nums;
+        color: #52647d;
+    }
+}
+
+@media (max-width: 1200px) {
+    .pagina-historico .conteudo-historico {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 700px) {
+    .pagina-historico .conteudo-historico {
+        padding: 18px 14px 25px;
+    }
+
+    .pagina-historico .conteudo-historico h1 {
+        font-size: 23px;
+    }
+
+    .pagina-historico .historico-formulario {
+        padding: 12px;
+    }
+
+    .pagina-historico .filtros-historico {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pagina-historico .periodo-filtro,
+    .pagina-historico .tipo-filtro,
+    .pagina-historico .botoes-filtros-historico {
+        grid-column: 1 / -1;
+    }
+
+    .pagina-historico .tabela-historico tbody tr {
+        grid-template-areas:
+            "data data"
+            "usuario usuario"
+            "acao acao"
+            "descricao descricao";
+        border-color: #dfe6ef;
+        box-shadow: 0 2px 8px rgba(29, 46, 104, 0.04);
+    }
+
+    .pagina-historico .tabela-historico tbody td:nth-child(3) {
+        justify-self: stretch;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .pagina-historico .tabela-historico tbody tr td:nth-child(n) {
+        background: transparent;
+    }
+
+    .pagina-historico .historico-codigo {
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pagina-historico *,
+    .pagina-historico *::before,
+    .pagina-historico *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .pagina-historico button:not(:disabled):active,
+    .pagina-historico .voltar-historico:hover {
+        transform: none;
+    }
+}

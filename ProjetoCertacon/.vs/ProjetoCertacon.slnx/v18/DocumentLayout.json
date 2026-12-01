@@ -1,236 +1,239 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\",
+  "WorkspaceRootPath": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\recuperacaosenhacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\recuperacaosenhacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\recuperacaosenhacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\recuperacaosenhaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\recuperacaosenhaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\recuperacaosenhaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\44788197855\\AppData\\Roaming\\Microsoft\\UserSecrets\\d76744aa-b8dc-42d1-94c8-f86bc9027c53\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\emailservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\emailservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\emailservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\data\\integracertaconcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\data\\integracertaconcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\data\\integracertaconcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\recuperacaosenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\recuperacaosenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\recuperacaosenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\artigoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\artigoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\artigoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\minhaspermissoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\minhaspermissoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\minhaspermissoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\inteligenciaartificialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\inteligenciaartificialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\inteligenciaartificialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\resumointeligente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\resumointeligente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\resumointeligente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\buscaartigosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\buscaartigosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\buscaartigosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\baseconhecimentoiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\baseconhecimentoiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\baseconhecimentoiacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\hashartigoiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\hashartigoiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\hashartigoiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\artigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\artigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\artigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\inteligenciaartificialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\inteligenciaartificialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\inteligenciaartificialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\controleusoiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\controleusoiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\controleusoiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\usointeligenciaartificial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\usointeligenciaartificial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\usointeligenciaartificial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\groqtestecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\groqtestecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\groqtestecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\groqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\groqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\groqservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\projetocertacon.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\projetocertacon.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\projetocertacon.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\simuladortributariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\simuladortributariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\simuladortributariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\agendafiscalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\agendafiscalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\agendafiscalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\simuladortributarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\simuladortributarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\simuladortributarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\cenariotributario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\cenariotributario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\cenariotributario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\tema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\tema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\tema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\obrigacaofiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\obrigacaofiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\obrigacaofiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\historicoleituracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\historicoleituracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\historicoleituracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\favoritoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\favoritoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\favoritoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\historicoleitura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\historicoleitura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\historicoleitura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\model favoritoartigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\model favoritoartigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\model favoritoartigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\glossariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\glossariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\glossariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\glossariofiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\glossariofiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\glossariofiscal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\limiteconsultachavesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\limiteconsultachavesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\limiteconsultachavesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\chavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\chavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\chavescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\validacaonfeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\validacaonfeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\validacaonfeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\validacaocnpjservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\validacaocnpjservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\validacaocnpjservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\permissoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\permissoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\permissoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\perfiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\perfiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\perfiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\clientescrontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\clientescrontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\clientescrontoller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\fotoperfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\fotoperfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\fotoperfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\meuperfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\meuperfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\meuperfilcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\auditoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\auditoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\auditoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\temascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\temascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\temascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\cadastroclientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\cadastroclientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\cadastroclientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\autenticacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\autenticacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\autenticacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\perfilpermissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\perfilpermissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\perfilpermissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\armazenamentoxmlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\armazenamentoxmlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\armazenamentoxmlservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\notasfiscaiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\controllers\\notasfiscaiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\controllers\\notasfiscaiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\permissaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\permissaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\permissaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\data\\integracertaconcontext.permissoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\data\\integracertaconcontext.permissoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\data\\integracertaconcontext.permissoes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\perfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\permissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\models\\permissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\models\\permissao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\auditoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\services\\auditoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\services\\auditoriaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\44788197855\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|c:\\users\\54198904880\\desktop\\certacon-integra\\projetocertacon\\projetocertacon\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{16823AE1-98B3-1FAE-8D9B-3D09803D42B0}|ProjetoCertacon\\ProjetoCertacon.csproj|solutionrelative:projetocertacon\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
@@ -246,10 +249,23 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\10.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-01T17:13:58.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "RecuperacaoSenhaController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\RecuperacaoSenhaController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\RecuperacaoSenhaController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\RecuperacaoSenhaController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\RecuperacaoSenhaController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\RecuperacaoSenhaController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\RecuperacaoSenhaController.cs",
               "ViewState": "AgIAAFYAAAAAAAAAAAAgwFoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -258,24 +274,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "RecuperacaoSenhaService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\RecuperacaoSenhaService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\RecuperacaoSenhaService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\RecuperacaoSenhaService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\RecuperacaoSenhaService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\RecuperacaoSenhaService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\RecuperacaoSenhaService.cs",
-              "ViewState": "AgIAAGUBAAAAAAAAAAAAAAUCAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAGIBAAAAAAAAAIBJwAUCAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T16:58:57.44Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "RecuperacaoSenha.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\RecuperacaoSenha.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\RecuperacaoSenha.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\RecuperacaoSenha.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\RecuperacaoSenha.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\RecuperacaoSenha.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\RecuperacaoSenha.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -284,11 +300,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "ArtigosController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ArtigosController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ArtigosController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\ArtigosController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ArtigosController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ArtigosController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\ArtigosController.cs",
               "ViewState": "AgIAAG8CAAAAAAAAAADwv4YCAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -297,24 +313,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Usuario.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Usuario.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\Usuario.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Usuario.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\Usuario.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAAADsAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAIBQwDsAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-22T19:27:41.224Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Program.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Program.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Program.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Program.cs",
               "RelativeToolTip": "ProjetoCertacon\\Program.cs",
               "ViewState": "AgIAANQAAAAAAAAAAAAAwJcAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -323,11 +339,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "EmailService.cs.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\EmailService.cs.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\EmailService.cs.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\EmailService.cs.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\EmailService.cs.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\EmailService.cs.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\EmailService.cs.cs",
               "ViewState": "AgIAAHcAAAAAAAAAAAAAwIcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -336,11 +352,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "IntegraCertaconContext.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Data\\IntegraCertaconContext.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.cs",
               "RelativeToolTip": "ProjetoCertacon\\Data\\IntegraCertaconContext.cs",
               "ViewState": "AgIAAFEAAAAAAAAAAAAAwGsAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -349,24 +365,22 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "secrets.json",
               "DocumentMoniker": "C:\\Users\\44788197855\\AppData\\Roaming\\Microsoft\\UserSecrets\\d76744aa-b8dc-42d1-94c8-f86bc9027c53\\secrets.json",
-              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\d76744aa-b8dc-42d1-94c8-f86bc9027c53\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\44788197855\\AppData\\Roaming\\Microsoft\\UserSecrets\\d76744aa-b8dc-42d1-94c8-f86bc9027c53\\secrets.json",
               "ToolTip": "C:\\Users\\44788197855\\AppData\\Roaming\\Microsoft\\UserSecrets\\d76744aa-b8dc-42d1-94c8-f86bc9027c53\\secrets.json",
-              "RelativeToolTip": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\d76744aa-b8dc-42d1-94c8-f86bc9027c53\\secrets.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "RelativeToolTip": "..\\..\\..\\..\\44788197855\\AppData\\Roaming\\Microsoft\\UserSecrets\\d76744aa-b8dc-42d1-94c8-f86bc9027c53\\secrets.json",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-26T11:28:59.759Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T11:28:59.759Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "UsoInteligenciaArtificial.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\UsoInteligenciaArtificial.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\UsoInteligenciaArtificial.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\UsoInteligenciaArtificial.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\UsoInteligenciaArtificial.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\UsoInteligenciaArtificial.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\UsoInteligenciaArtificial.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -375,11 +389,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "BuscaArtigosService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\BuscaArtigosService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\BuscaArtigosService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\BuscaArtigosService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\BuscaArtigosService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\BuscaArtigosService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\BuscaArtigosService.cs",
               "ViewState": "AgIAAAICAAAAAAAAAAAkwBACAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -388,11 +402,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\appsettings.json",
               "RelativeDocumentMoniker": "ProjetoCertacon\\appsettings.json",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\appsettings.json",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\appsettings.json",
               "RelativeToolTip": "ProjetoCertacon\\appsettings.json",
               "ViewState": "AgIAAAQAAAAAAAAAAAAgwBIAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -401,24 +415,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "MinhasPermissoesController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MinhasPermissoesController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MinhasPermissoesController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\MinhasPermissoesController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MinhasPermissoesController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MinhasPermissoesController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\MinhasPermissoesController.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAAAD4AAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAACwAAAAAAAAAAIBJwD4AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T11:58:18.801Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "HashArtigoIAService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\HashArtigoIAService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\HashArtigoIAService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\HashArtigoIAService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\HashArtigoIAService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\HashArtigoIAService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\HashArtigoIAService.cs",
               "ViewState": "AgIAAEEAAAAAAAAAAAAmwF8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -427,24 +441,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "InteligenciaArtificialService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\InteligenciaArtificialService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\InteligenciaArtificialService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\InteligenciaArtificialService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\InteligenciaArtificialService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\InteligenciaArtificialService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\InteligenciaArtificialService.cs",
-              "ViewState": "AgIAAOIBAAAAAAAAAIBJwPYBAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAN8BAAAAAAAAAIBZwPYBAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T12:06:36.377Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "ResumoInteligente.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ResumoInteligente.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ResumoInteligente.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\ResumoInteligente.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ResumoInteligente.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ResumoInteligente.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\ResumoInteligente.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAADwvxIAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -453,11 +467,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "BaseConhecimentoIAController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\BaseConhecimentoIAController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\BaseConhecimentoIAController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\BaseConhecimentoIAController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\BaseConhecimentoIAController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\BaseConhecimentoIAController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\BaseConhecimentoIAController.cs",
               "ViewState": "AgIAAD4CAAAAAAAAAAAmwFwCAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -466,11 +480,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "ControleUsoIAService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ControleUsoIAService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ControleUsoIAService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\ControleUsoIAService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ControleUsoIAService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ControleUsoIAService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\ControleUsoIAService.cs",
               "ViewState": "AgIAACwBAAAAAAAAAAAmwEIBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -479,11 +493,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "Artigo.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Artigo.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Artigo.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\Artigo.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Artigo.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Artigo.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\Artigo.cs",
               "ViewState": "AgIAACAAAAAAAAAAAAAIwDUAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -492,11 +506,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "InteligenciaArtificialController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\InteligenciaArtificialController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\InteligenciaArtificialController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\InteligenciaArtificialController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\InteligenciaArtificialController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\InteligenciaArtificialController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\InteligenciaArtificialController.cs",
               "ViewState": "AgIAABYBAAAAAAAAAAAcwLMBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -505,11 +519,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "GroqTesteController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GroqTesteController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GroqTesteController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\GroqTesteController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GroqTesteController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GroqTesteController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\GroqTesteController.cs",
               "ViewState": "AgIAAF4AAAAAAAAAAAAmwHgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -518,11 +532,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "ProjetoCertacon.csproj",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
               "RelativeDocumentMoniker": "ProjetoCertacon\\ProjetoCertacon.csproj",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\ProjetoCertacon.csproj",
               "RelativeToolTip": "ProjetoCertacon\\ProjetoCertacon.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -531,11 +545,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "GroqService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\GroqService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\GroqService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\GroqService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\GroqService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\GroqService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\GroqService.cs",
               "ViewState": "AgIAAOMAAAAAAAAAAAAIwAoBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -544,11 +558,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "SimuladorTributarioController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\SimuladorTributarioController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\SimuladorTributarioController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\SimuladorTributarioController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\SimuladorTributarioController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\SimuladorTributarioController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\SimuladorTributarioController.cs",
               "ViewState": "AgIAAAgCAAAAAAAAAAAqwA0CAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -557,24 +571,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "CenarioTributario.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\CenarioTributario.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\CenarioTributario.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\CenarioTributario.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\CenarioTributario.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\CenarioTributario.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\CenarioTributario.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAzwB0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwB0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T19:30:03.53Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "AgendaFiscalController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AgendaFiscalController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AgendaFiscalController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\AgendaFiscalController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AgendaFiscalController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AgendaFiscalController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\AgendaFiscalController.cs",
               "ViewState": "AgIAAPsCAAAAAAAAAAAkwBUDAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -583,11 +597,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "SimuladorTributarioService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\SimuladorTributarioService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\SimuladorTributarioService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\SimuladorTributarioService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\SimuladorTributarioService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\SimuladorTributarioService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\SimuladorTributarioService.cs",
               "ViewState": "AgIAAPEAAAAAAAAAAAAkwAsBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -596,11 +610,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "GlossarioController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GlossarioController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GlossarioController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\GlossarioController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GlossarioController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\GlossarioController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\GlossarioController.cs",
               "ViewState": "AgIAABMBAAAAAAAAAAAhwC4BAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -609,11 +623,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "Model FavoritoArtigo.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Model FavoritoArtigo.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Model FavoritoArtigo.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\Model FavoritoArtigo.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Model FavoritoArtigo.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Model FavoritoArtigo.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\Model FavoritoArtigo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -622,11 +636,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "HistoricoLeitura.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\HistoricoLeitura.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\HistoricoLeitura.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\HistoricoLeitura.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\HistoricoLeitura.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\HistoricoLeitura.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\HistoricoLeitura.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -635,11 +649,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "ObrigacaoFiscal.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ObrigacaoFiscal.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ObrigacaoFiscal.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\ObrigacaoFiscal.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ObrigacaoFiscal.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\ObrigacaoFiscal.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\ObrigacaoFiscal.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAkwB0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -648,11 +662,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "Tema.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Tema.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Tema.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\Tema.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Tema.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Tema.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\Tema.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAQwBsAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -661,11 +675,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "HistoricoLeituraController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\HistoricoLeituraController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\HistoricoLeituraController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\HistoricoLeituraController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\HistoricoLeituraController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\HistoricoLeituraController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\HistoricoLeituraController.cs",
               "ViewState": "AgIAAHIBAAAAAAAAAAAAwJABAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -674,24 +688,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "FavoritosController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FavoritosController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FavoritosController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\FavoritosController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FavoritosController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FavoritosController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\FavoritosController.cs",
-              "ViewState": "AgIAAC4BAAAAAAAAAIBZwFMBAAABAAAAAAAAAA==",
+              "ViewState": "AgIAACsBAAAAAAAAACBjwFMBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T18:04:05.832Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "ChavesController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ChavesController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ChavesController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\ChavesController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ChavesController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ChavesController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\ChavesController.cs",
               "ViewState": "AgIAAFUAAAAAAAAAAAAqwIcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -700,11 +714,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "GlossarioFiscal.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\GlossarioFiscal.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\GlossarioFiscal.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\GlossarioFiscal.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\GlossarioFiscal.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\GlossarioFiscal.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\GlossarioFiscal.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -713,11 +727,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "ValidacaoCnpjService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoCnpjService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoCnpjService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\ValidacaoCnpjService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoCnpjService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoCnpjService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\ValidacaoCnpjService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -726,11 +740,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "LimiteConsultaChavesService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\LimiteConsultaChavesService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\LimiteConsultaChavesService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\LimiteConsultaChavesService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\LimiteConsultaChavesService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\LimiteConsultaChavesService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\LimiteConsultaChavesService.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -739,11 +753,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "PermissoesController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PermissoesController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PermissoesController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\PermissoesController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PermissoesController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PermissoesController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\PermissoesController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAIMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -752,11 +766,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 46,
               "Title": "TemasController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\TemasController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\TemasController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\TemasController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\TemasController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\TemasController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\TemasController.cs",
               "ViewState": "AgIAAEkAAAAAAAAAAAAqwG8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -765,11 +779,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "ValidacaoNfeService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoNfeService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoNfeService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\ValidacaoNfeService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoNfeService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ValidacaoNfeService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\ValidacaoNfeService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -778,11 +792,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 47,
               "Title": "UsuariosController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\UsuariosController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\UsuariosController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\UsuariosController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\UsuariosController.cs",
               "ViewState": "AgIAAEIBAAAAAAAAAAAqwGgBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -791,11 +805,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": "ClientesCrontoller.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ClientesCrontoller.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ClientesCrontoller.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\ClientesCrontoller.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ClientesCrontoller.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\ClientesCrontoller.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\ClientesCrontoller.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -804,11 +818,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "PerfisController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PerfisController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PerfisController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\PerfisController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PerfisController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\PerfisController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\PerfisController.cs",
               "ViewState": "AgIAAGYAAAAAAAAAAAAqwIwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -817,11 +831,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 44,
               "Title": "MeuPerfilController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MeuPerfilController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MeuPerfilController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\MeuPerfilController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MeuPerfilController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\MeuPerfilController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\MeuPerfilController.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAmwGsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -830,11 +844,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 45,
               "Title": "AuditoriaController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AuditoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AuditoriaController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\AuditoriaController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AuditoriaController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AuditoriaController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\AuditoriaController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -843,11 +857,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 43,
               "Title": "FotoPerfilController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FotoPerfilController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FotoPerfilController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\FotoPerfilController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FotoPerfilController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\FotoPerfilController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\FotoPerfilController.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAmwE8AAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -856,11 +870,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 48,
               "Title": "CadastroClientesController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\CadastroClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\CadastroClientesController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\CadastroClientesController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\CadastroClientesController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\CadastroClientesController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\CadastroClientesController.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAqwFsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -869,11 +883,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 49,
               "Title": "AutenticacaoController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AutenticacaoController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AutenticacaoController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\AutenticacaoController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AutenticacaoController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\AutenticacaoController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\AutenticacaoController.cs",
               "ViewState": "AgIAAOgAAAAAAAAAAAAqwA4BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -882,11 +896,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 50,
               "Title": "PerfilPermissao.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\PerfilPermissao.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\PerfilPermissao.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\PerfilPermissao.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\PerfilPermissao.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\PerfilPermissao.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\PerfilPermissao.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -895,11 +909,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 51,
               "Title": "ArmazenamentoXmlService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ArmazenamentoXmlService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ArmazenamentoXmlService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\ArmazenamentoXmlService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ArmazenamentoXmlService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\ArmazenamentoXmlService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\ArmazenamentoXmlService.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAwCgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -908,11 +922,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 52,
               "Title": "NotasFiscaisController.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\NotasFiscaisController.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\NotasFiscaisController.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Controllers\\NotasFiscaisController.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\NotasFiscaisController.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Controllers\\NotasFiscaisController.cs",
               "RelativeToolTip": "ProjetoCertacon\\Controllers\\NotasFiscaisController.cs",
               "ViewState": "AgIAADsCAAAAAAAAAAAqwFECAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -921,11 +935,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 56,
               "Title": "Permissao.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Permissao.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Permissao.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\Permissao.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Permissao.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Permissao.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\Permissao.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -934,11 +948,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 55,
               "Title": "Perfil.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Perfil.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Perfil.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Models\\Perfil.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Perfil.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Models\\Perfil.cs",
               "RelativeToolTip": "ProjetoCertacon\\Models\\Perfil.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -947,11 +961,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 54,
               "Title": "IntegraCertaconContext.Permissoes.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.Permissoes.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.Permissoes.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Data\\IntegraCertaconContext.Permissoes.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.Permissoes.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Data\\IntegraCertaconContext.Permissoes.cs",
               "RelativeToolTip": "ProjetoCertacon\\Data\\IntegraCertaconContext.Permissoes.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -960,11 +974,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 53,
               "Title": "PermissaoService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\PermissaoService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\PermissaoService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\PermissaoService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\PermissaoService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\PermissaoService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\PermissaoService.cs",
               "ViewState": "AgIAAHAAAAAAAAAAAAAqwJYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -973,11 +987,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 57,
               "Title": "AuditoriaService.cs",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\AuditoriaService.cs",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\AuditoriaService.cs",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Services\\AuditoriaService.cs",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\AuditoriaService.cs",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Services\\AuditoriaService.cs",
               "RelativeToolTip": "ProjetoCertacon\\Services\\AuditoriaService.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAcwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -986,11 +1000,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 58,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "ProjetoCertacon\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\44788197855\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\54198904880\\Desktop\\Certacon-integra\\ProjetoCertacon\\ProjetoCertacon\\Properties\\launchSettings.json",
               "RelativeToolTip": "ProjetoCertacon\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAUAAAAAAAAAAAAowBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
